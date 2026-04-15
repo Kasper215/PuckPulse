@@ -1,11 +1,16 @@
 from src.domain.entities.user import User
+from src.domain.interfaces.iauth_service import IAuthService
 
-class AuthService:
-    def __init__(self, logger, repo):
+class AuthService(IAuthService):
+    def __init__(self, logger, json_helper):
         self.logger = logger
-        self.repo = repo # JsonHelper used directly here for simplicity
+        self.json_helper = json_helper
         self.users = []
         self.current_user = None
+
+    def logout(self):
+        self.current_user = None
+        self.logger.log("system", "User logged out")
 
     def load_users(self, data):
         self.users = [User.from_dict(d) for d in data]

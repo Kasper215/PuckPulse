@@ -1,9 +1,19 @@
 from src.domain.entities.player import Player
+from src.domain.interfaces.iclub_service import IClubService
 
-class PlayerService:
+class PlayerService(IClubService):
     def __init__(self, logger):
         self.logger = logger
         self.players = []
+
+    def add_item(self, item):
+        self.players.append(item)
+
+    def remove_item(self, item_id):
+        self.players = [p for p in self.players if p.person_id != item_id]
+
+    def update_item(self, item_id, data):
+        return self.update_player(item_id, data, "system")
 
     def set_players(self, players):
         self.players = players

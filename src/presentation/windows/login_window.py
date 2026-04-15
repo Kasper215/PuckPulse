@@ -1,5 +1,6 @@
 import tkinter as tk
 from tkinter import messagebox
+from src.utils.resource_helper import resource_path
 
 class LoginWindow:
     def __init__(self, auth_service, on_success, club=None):
@@ -11,6 +12,12 @@ class LoginWindow:
         self.root.title("PuckPulse - Авторизация")
         self.root.geometry("450x550")
         self.root.resizable(False, False)
+        
+        # Set icon
+        try:
+            self.root.iconbitmap(resource_path("logo.ico"))
+        except:
+            pass
         
         self.bg_color = "#f4f7f6"
         self.card_color = "#ffffff"
@@ -76,4 +83,3 @@ class LoginWindow:
 
     def run(self):
         self.root.mainloop()
-

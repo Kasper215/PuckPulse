@@ -1,0 +1,38 @@
+[
+    {
+        "id": "p1",
+        "full_name": "Александров Александр",
+        "age": 22,
+        "position": "Нападающий",
+        "number": 10,
+        "goals": 15,
+        "assists": 8,
+        "penalty_minutes": 12,
+        "contract_end": "2026-05-15",
+        "is_disqualified": false
+    },
+    {
+        "id": "p2",
+        "full_name": "Белов Борис",
+        "age": 25,
+        "position": "Защитник",
+        "number": 4,
+        "goals": 2,
+        "assists": 12,
+        "penalty_minutes": 45,
+        "contract_end": "2024-12-31",
+        "is_disqualified": false
+    },
+    {
+        "id": "p3",
+        "full_name": "Викторов Виктор",
+        "age": 21,
+        "position": "Вратарь",
+        "number": 1,
+        "goals": 0,
+        "assists": 1,
+        "penalty_minutes": 2,
+        "contract_end": "2027-01-01",
+        "is_disqualified": true
+    }
+]

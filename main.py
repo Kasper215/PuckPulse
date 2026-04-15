@@ -23,10 +23,27 @@ from src.presentation.windows.login_window import LoginWindow
 from src.presentation.windows.admin_window import AdminWindow
 from src.presentation.windows.user_window import UserWindow
 
+from src.utils.resource_helper import resource_path
+
 class Application:
     def __init__(self):
         self.data_dir = "data"
         self.club = HockeyClub()
+        
+        # Ensure data dir exists locally for saving
+        if not os.path.exists(self.data_dir):
+            os.makedirs(self.data_dir)
+            
+            # If bundled, copy default data from internal storage to local folder
+            internal_data = resource_path("data")
+            if os.path.exists(internal_data) and os.path.abspath(internal_data) != os.path.abspath(self.data_dir):
+                import shutil
+                for item in os.listdir(internal_data):
+                    s = os.path.join(internal_data, item)
+                    d = os.path.join(self.data_dir, item)
+                    if os.path.isfile(s):
+                        shutil.copy2(s, d)
+
         self.logger = FileLogger(os.path.join(self.data_dir, "app.log"))
         
         self.auth_service = AuthService(self.logger, JsonHelper)

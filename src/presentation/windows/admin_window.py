@@ -9,6 +9,8 @@ from src.domain.entities.player import Player
 from src.domain.entities.coach import Coach
 from src.domain.entities.match import Match
 
+from src.utils.resource_helper import resource_path
+
 class AdminWindow:
     def __init__(self, club, logger, on_logout, on_save):
         self.club = club
@@ -18,6 +20,12 @@ class AdminWindow:
         
         self.root = tk.Tk()
         self.root.title("PuckPulse - Панель Администратора")
+        
+        try:
+            self.root.iconbitmap(resource_path("logo.ico"))
+        except:
+            pass
+            
         self.root.geometry("1024x768")
         self.root.configure(bg="#eef2f5") # nicer background
         

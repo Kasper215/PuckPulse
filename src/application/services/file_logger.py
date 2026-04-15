@@ -1,7 +1,9 @@
 import datetime
 import os
 
-class FileLogger:
+from src.domain.interfaces.ilogger import ILogger
+
+class FileLogger(ILogger):
     def __init__(self, log_file):
         self.log_file = log_file
         os.makedirs(os.path.dirname(log_file), exist_ok=True)
