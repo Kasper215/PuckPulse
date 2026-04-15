@@ -1,0 +1,3 @@
+# Project dependencies
+# PyQt6 or PySide6 usually for windows
+# pydantic
