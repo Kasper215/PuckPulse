@@ -1,38 +1,68 @@
-# Hockey Club Information System
+# 🏒 PuckPulse — Система управления хоккейным клубом
 
-## Description
-A Clean Architecture based system for managing a hockey club.
+![License](https://img.shields.io/badge/license-MIT-blue.svg)
+![Python](https://img.shields.io/badge/python-3.10%2B-blue.svg)
+![UI](https://img.shields.io/badge/UI-Tkinter-orange.svg)
 
-## Requirements
-- Python 3.10+
-- Tkinter (standard library)
+**PuckPulse** — это комплексное решение для автоматизации бизнес-процессов хоккейного клуба. Приложение позволяет управлять составом команды, складскими запасами, расписанием матчей и системой учета экипировки.
 
-## Installation
-You can install the project in editable mode:
-```bash
-pip install -e .
-```
+---
 
-## Running
-```bash
-python main.py
-```
-Or if installed:
-```bash
-puckpulse
-```
+## ✨ Ключевые возможности
 
-## Building Executable (Windows)
-To create a standalone `.exe` file, run the following command or use `compile.bat`:
-```bash
-pyinstaller --clean PuckPulse.spec
-```
-The result will be in the `dist` folder.
+### 👤 Управление кадрами
+- **База игроков**: Учет статистики (голы, пасы), номеров и позиций.
+- **Тренерский состав**: Мониторинг квалификации и опыта сотрудников.
+- **Дисциплина**: Автоматическое отслеживание дисквалификаций и сроков действия контрактов.
 
+### 📦 Складской учет и экипировка
+- **Управление складом**: Мониторинг остатков инвентаря на складе в реальном времени.
+- **Система выдачи**: Простая привязка экипировки к конкретному игроку.
+- **Имитация времени**: Уникальная система контроля возвратов (20 секунд в приложении = игровой цикл), позволяющая отслеживать просроченный инвентарь.
 
-## Features
-- Auth (admin/user)
-- Player/Coach/Match management
-- Equipment issuing
-- JSON storage
-- Logging
+### 📅 Календарь и статистика
+- **Учет матчей**: Фиксация результатов встреч и составов команд.
+- **Отчетность**: Генерация сводных отчетов по эффективности игроков и результатам сезона.
+
+---
+
+## 🚀 Технологический стек
+- **Язык разработки**: Python 3.14
+- **Графический интерфейс**: Tkinter (с использованием кастомных тем и стилей ttk)
+- **Хранение данных**: JSON (локальная база данных с поддержкой AppData)
+- **Упаковка**: PyInstaller + Inno Setup
+
+---
+
+## 🛠 Установка и запуск
+
+1. **Клонируйте репозиторий**:
+   ```bash
+   git clone https://github.com/Kasper215/PuckPulse.git
+   ```
+2. **Установите зависимости**:
+   ```bash
+   pip install -r requirements.txt
+   ```
+3. **Запустите приложение**:
+   ```bash
+   python main.py
+   ```
+
+---
+
+## 📂 Структура проекта
+- `src/domain`: Ядро системы (сущности и интерфейсы).
+- `src/application`: Бизнес-логика и сервисы.
+- `src/infrastructure`: Работа с файловой системой (JSON).
+- `src/presentation`: Графический интерфейс (Windows).
+- `data/`: Локальные файлы базы данных.
+
+---
+
+## 📝 Разработчик
+- **Автор**: Kasper215
+- **Проект**: Курсовая работа по дисциплине "Программная инженерия"
+
+---
+*Developed with ❤️ for Hockey.*
