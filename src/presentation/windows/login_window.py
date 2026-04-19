@@ -1,6 +1,6 @@
 import tkinter as tk
 from tkinter import messagebox
-from src.utils.resource_helper import resource_path
+from utils.resource_helper import resource_path
 
 class LoginWindow:
     def __init__(self, auth_service, on_success, club=None):
@@ -70,7 +70,7 @@ class LoginWindow:
             messagebox.showerror("Ошибка", "Неверный логин или пароль")
 
     def open_register(self):
-        from src.presentation.windows.register_window import RegisterWindow
+        from presentation.windows.register_window import RegisterWindow
         self.root.destroy()
         reg_win = RegisterWindow(self.auth_service, self.go_to_login, club=self.club)
         reg_win.run()

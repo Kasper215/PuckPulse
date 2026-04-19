@@ -1,7 +1,7 @@
 import datetime
 import os
 
-from src.domain.interfaces.ilogger import ILogger
+from domain.interfaces.ilogger import ILogger
 
 class FileLogger(ILogger):
     def __init__(self, log_file):
@@ -12,3 +12,9 @@ class FileLogger(ILogger):
         timestamp = datetime.datetime.now().strftime("%Y-%m-%d %H:%M:%S")
         with open(self.log_file, 'a', encoding='utf-8') as f:
             f.write(f"[{timestamp}] User: {username} | Action: {action}\n")
+
+    def get_logs(self):
+        if not os.path.exists(self.log_file):
+            return []
+        with open(self.log_file, 'r', encoding='utf-8') as f:
+            return f.readlines()

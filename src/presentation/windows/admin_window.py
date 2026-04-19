@@ -1,15 +1,17 @@
 import tkinter as tk
 from tkinter import ttk, messagebox
-from src.presentation.windows.add_player_window import AddPlayerWindow
-from src.presentation.windows.add_coach_window import AddCoachWindow
-from src.presentation.windows.add_match_window import AddMatchWindow
-from src.presentation.windows.player_details_window import PlayerDetailsWindow
-from src.presentation.windows.issue_equipment_window import IssueEquipmentWindow
-from src.domain.entities.player import Player
-from src.domain.entities.coach import Coach
-from src.domain.entities.match import Match
+from presentation.windows.add_player_window import AddPlayerWindow
+from presentation.windows.add_coach_window import AddCoachWindow
+from presentation.windows.add_match_window import AddMatchWindow
+from presentation.windows.player_details_window import PlayerDetailsWindow
+from presentation.windows.issue_equipment_window import IssueEquipmentWindow
+from presentation.windows.add_equipment_window import AddEquipmentWindow
+from presentation.windows.equipment_details_window import EquipmentDetailsWindow
+from domain.entities.player import Player
+from domain.entities.coach import Coach
+from domain.entities.match import Match
 
-from src.utils.resource_helper import resource_path
+from utils.resource_helper import resource_path
 
 class AdminWindow:
     def __init__(self, club, logger, on_logout, on_save):
@@ -39,6 +41,15 @@ class AdminWindow:
         self.bg_color = "#eef2f5"
         
         self.setup_ui()
+        self.start_auto_refresh()
+
+    def start_auto_refresh(self):
+        try:
+            if self.root.winfo_exists():
+                self.refresh_overdue_list()
+                self.root.after(5000, self.start_auto_refresh)
+        except:
+            pass
 
     def setup_ui(self):
         main_frame = tk.Frame(self.root, padx=20, pady=20, bg=self.bg_color)
@@ -103,6 +114,24 @@ class AdminWindow:
         tk.Button(btn_view_c, text="Редактировать", command=self.edit_coach, bg="#f0ad4e", fg="white", font=("Segoe UI", 9, "bold"), relief=tk.FLAT).pack(side=tk.RIGHT, padx=2)
         tk.Button(btn_view_c, text="Детали", command=self.view_coach, bg="#17a2b8", fg="white", font=("Segoe UI", 9, "bold"), relief=tk.FLAT).pack(side=tk.RIGHT, padx=2)
 
+        # Tab 3: Warehouse (Склад)
+        self.warehouse_tab = tk.Frame(self.notebook, bg="#ffffff")
+        self.notebook.add(self.warehouse_tab, text=" Склад ")
+        
+        ws_top = tk.Frame(self.warehouse_tab, padx=15, pady=10, bg="#ffffff")
+        ws_top.pack(fill=tk.X)
+        tk.Label(ws_top, text="Поиск:", bg="#ffffff", font=self.font_main).pack(side=tk.LEFT)
+        self.search_equip_entry = tk.Entry(ws_top, font=self.font_main, relief=tk.SOLID, bd=1)
+        self.search_equip_entry.pack(side=tk.LEFT, padx=10, fill=tk.X, expand=True)
+        self.search_equip_entry.bind("<KeyRelease>", self.refresh_warehouse_list)
+        
+        self.warehouse_listbox = tk.Listbox(self.warehouse_tab, height=6, font=self.font_main, relief=tk.FLAT, bd=1, highlightbackground="#ccc")
+        self.warehouse_listbox.pack(fill=tk.BOTH, expand=True, padx=15, pady=(0, 10))
+        
+        btn_view_e = tk.Frame(self.warehouse_tab, bg="#ffffff")
+        btn_view_e.pack(fill=tk.X, padx=15, pady=(0, 10))
+        tk.Button(btn_view_e, text="Детали", command=self.view_equipment, bg="#17a2b8", fg="white", font=("Segoe UI", 9, "bold"), relief=tk.FLAT).pack(side=tk.RIGHT, padx=2)
+
         # Bottom section: 3 columns
         bottom_frame = tk.Frame(main_frame, bg=self.bg_color)
         bottom_frame.pack(fill=tk.BOTH, expand=True, pady=10)
@@ -117,6 +146,7 @@ class AdminWindow:
         tk.Button(inner_add, text="+ Игрок", command=self.open_add_player, bg="#f8f9fa", font=("Segoe UI", 10, "bold"), relief=tk.GROOVE, pady=8).pack(fill=tk.X, pady=5)
         tk.Button(inner_add, text="+ Тренер", command=self.open_add_coach, bg="#f8f9fa", font=("Segoe UI", 10, "bold"), relief=tk.GROOVE, pady=8).pack(fill=tk.X, pady=5)
         tk.Button(inner_add, text="+ Матч", command=self.open_add_match, bg="#f8f9fa", font=("Segoe UI", 10, "bold"), relief=tk.GROOVE, pady=8).pack(fill=tk.X, pady=5)
+        tk.Button(inner_add, text="+ Экипировка", command=self.open_add_equipment, bg="#f8f9fa", font=("Segoe UI", 10, "bold"), relief=tk.GROOVE, pady=8).pack(fill=tk.X, pady=5)
 
         # 3) GroupBox «Match Statistics»
         gb_match_stats = ttk.LabelFrame(bottom_frame, text=" Статистика матчей ")
@@ -149,10 +179,12 @@ class AdminWindow:
         inner_ov.pack(fill=tk.BOTH, expand=True)
         self.overdue_listbox = tk.Listbox(inner_ov, height=6, font=self.font_main, relief=tk.FLAT, bd=1, highlightbackground="#ccc")
         self.overdue_listbox.pack(fill=tk.BOTH, expand=True, padx=15, pady=15)
+        self.overdue_listbox.bind("<Double-1>", self.handle_overdue_click)
 
         self.refresh_player_list()
         self.refresh_coach_list()
         self.refresh_match_list()
+        self.refresh_warehouse_list()
         self.refresh_overdue_list()
 
     def refresh_player_list(self, event=None):
@@ -189,14 +221,24 @@ class AdminWindow:
                 self.match_listbox.insert(tk.END, title)
                 self.displayed_matches.append(m)
 
+    def refresh_warehouse_list(self, event=None):
+        self.warehouse_listbox.delete(0, tk.END)
+        search = self.search_equip_entry.get().lower()
+        
+        self.displayed_items = []
+        for i in self.club.warehouse:
+            if search in i.name.lower():
+                self.warehouse_listbox.insert(tk.END, f"{i.name} ({i.quantity} шт.)")
+                self.displayed_items.append(i)
+
     def refresh_overdue_list(self):
         self.overdue_listbox.delete(0, tk.END)
         import datetime
         now = datetime.datetime.now()
         
+        # 1. Check players
         for p in self.club.players:
             reason = []
-            # Check contract
             try:
                 end_date = datetime.datetime.strptime(p.contract_end, "%Y-%m-%d")
                 if end_date < now:
@@ -204,12 +246,32 @@ class AdminWindow:
             except:
                 pass
             
-            # Check disqualification
             if p.is_disqualified:
                 reason.append("Дисквалификация")
                 
             if reason:
-                self.overdue_listbox.insert(tk.END, f"{p.full_name} ({', '.join(reason)})")
+                self.overdue_listbox.insert(tk.END, f"ИГРОК: {p.full_name} ({', '.join(reason)})")
+
+        # 2. Check equipment (simulation: expires in 20 seconds)
+        for e in self.club.equipment:
+            try:
+                # Try format with seconds first, then date-only
+                try:
+                    issued_at = datetime.datetime.strptime(e.issue_date, "%Y-%m-%d %H:%M:%S")
+                except:
+                    issued_at = datetime.datetime.strptime(e.issue_date, "%Y-%m-%d")
+                
+                # If issued more than 20 seconds ago -> Overdue
+                diff = now - issued_at
+                if diff.total_seconds() > 20:
+                    player_name = "Неизвестно"
+                    for p in self.club.players:
+                        if p.person_id == e.player_id:
+                            player_name = p.full_name
+                            break
+                    self.overdue_listbox.insert(tk.END, f"ЭКИП: {e.equipment_name} у {player_name} (Срок истек!)")
+            except Exception as ex:
+                pass
 
     def view_player(self):
         idx = self.player_listbox.curselection()
@@ -335,15 +397,42 @@ class AdminWindow:
         IssueEquipmentWindow(self.root, self.club, self.issue_callback)
 
     def open_return_window(self):
-        from src.presentation.windows.return_equipment_window import ReturnEquipmentWindow
+        from presentation.windows.return_equipment_window import ReturnEquipmentWindow
         ReturnEquipmentWindow(self.root, self.club.equipment, self.return_callback)
 
     def issue_callback(self, item, date, p_id):
-        from src.domain.entities.issued_equipment import IssuedEquipment
-        new_e = IssuedEquipment(item, date, p_id)
+        from domain.entities.issued_equipment import IssuedEquipment
+        import datetime
+        # Use full timestamp for simulation
+        full_date = datetime.datetime.now().strftime("%Y-%m-%d %H:%M:%S")
+        new_e = IssuedEquipment(item, full_date, p_id)
         self.club.equipment.append(new_e)
         self.logger.log("admin", f"Выдана экипировка {item} игроку {p_id}")
         messagebox.showinfo("Успех", f"Выдано: {item}")
+        self.refresh_warehouse_list()
+        self.refresh_overdue_list()
+
+    def view_equipment(self):
+        idx = self.warehouse_listbox.curselection()
+        if not idx: return
+        item = self.displayed_items[idx[0]]
+        EquipmentDetailsWindow(self.root, self.club, item, self.issue_callback, self.refresh_warehouse_list)
+
+    def handle_overdue_click(self, event):
+        idx = self.overdue_listbox.curselection()
+        if not idx: return
+        text = self.overdue_listbox.get(idx[0])
+        
+        if text.startswith("ЭКИП:"):
+            # It's an equipment return
+            self.open_return_window()
+        elif text.startswith("ИГРОК:"):
+            # Show player details
+            name = text.split(":")[1].split("(")[0].strip()
+            for p in self.club.players:
+                if p.full_name == name:
+                    PlayerDetailsWindow(self.root, p, self.club.equipment, self.update_player_stats)
+                    break
 
     def return_callback(self, equipment_idx):
         if 0 <= equipment_idx < len(self.club.equipment):
@@ -426,6 +515,27 @@ class AdminWindow:
     def handle_logout(self):
         self.root.destroy()
         self.on_logout()
+
+    def open_add_equipment(self):
+        AddEquipmentWindow(self.root, self.add_equipment_callback)
+
+    def add_equipment_callback(self, data):
+        from domain.entities.warehouse_item import WarehouseItem
+        # Check if item already exists
+        for item in self.club.warehouse:
+            if item.name.lower() == data["name"].lower():
+                item.quantity += data["quantity"]
+                self.logger.log("admin", f"Пополнен запас {item.name} на {data['quantity']}")
+                messagebox.showinfo("Успех", f"Запас '{item.name}' пополнен")
+                self.refresh_warehouse_list()
+                return
+        
+        # Otherwise add new
+        new_item = WarehouseItem(data["name"], data["quantity"])
+        self.club.warehouse.append(new_item)
+        self.logger.log("admin", f"Добавлена новая категория экипировки: {data['name']} ({data['quantity']} шт.)")
+        messagebox.showinfo("Успех", f"Экипировка '{data['name']}' добавлена")
+        self.refresh_warehouse_list()
 
     def run(self):
         self.root.mainloop()

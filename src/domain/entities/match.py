@@ -1,5 +1,5 @@
 from typing import List
-from src.domain.entities.player import Player
+from domain.entities.player import Player
 
 class Match:
     def __init__(self, match_id: str, date: str, home_team: str, opponent: str, home_score: int, away_score: int, location: str = ""):

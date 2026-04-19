@@ -1,6 +1,6 @@
 import tkinter as tk
 from tkinter import ttk, messagebox
-from src.domain.entities.issued_equipment import IssuedEquipment
+from domain.entities.issued_equipment import IssuedEquipment
 import datetime
 
 class IssueEquipmentWindow:

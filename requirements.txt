@@ -1,3 +1,4 @@
 # Project dependencies
-# PyQt6 or PySide6 usually for windows
-# pydantic
+# Standard library (tkinter, json, os) is used.
+# Development and bundling:
+pyinstaller

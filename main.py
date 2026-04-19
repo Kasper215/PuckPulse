@@ -4,30 +4,32 @@ import os
 # Добавляем src в путь поиска модулей
 sys.path.append(os.path.join(os.path.dirname(__file__), 'src'))
 
-from src.domain.entities.hockey_club import HockeyClub
-from src.domain.entities.player import Player
-from src.domain.entities.coach import Coach
-from src.domain.entities.match import Match
-from src.domain.entities.issued_equipment import IssuedEquipment
-from src.domain.entities.user import User
-from src.domain.entities.warehouse_item import WarehouseItem
+from domain.entities.hockey_club import HockeyClub
+from domain.entities.player import Player
+from domain.entities.coach import Coach
+from domain.entities.match import Match
+from domain.entities.issued_equipment import IssuedEquipment
+from domain.entities.user import User
+from domain.entities.warehouse_item import WarehouseItem
 
-from src.application.services.auth_service import AuthService
-from src.application.services.file_logger import FileLogger
-from src.application.services.player_service import PlayerService
-from src.application.services.equipment_service import EquipmentService
+from application.services.auth_service import AuthService
+from application.services.file_logger import FileLogger
+from application.services.player_service import PlayerService
+from application.services.equipment_service import EquipmentService
 
-from src.infrastructure.file_system.json_helper import JsonHelper
+from infrastructure.file_system.json_helper import JsonHelper
 
-from src.presentation.windows.login_window import LoginWindow
-from src.presentation.windows.admin_window import AdminWindow
-from src.presentation.windows.user_window import UserWindow
+from presentation.windows.login_window import LoginWindow
+from presentation.windows.admin_window import AdminWindow
+from presentation.windows.user_window import UserWindow
 
-from src.utils.resource_helper import resource_path
+from utils.resource_helper import resource_path
 
 class Application:
     def __init__(self):
-        self.data_dir = "data"
+        # Храним данные в папке пользователя, чтобы не было ошибок доступа
+        self.data_dir = os.path.join(os.environ.get('APPDATA', os.path.expanduser('~')), "PuckPulse")
+
         self.club = HockeyClub()
         
         # Ensure data dir exists locally for saving
@@ -131,6 +133,10 @@ class Application:
             user_win = UserWindow(self.club, user, self.show_login)
             user_win.run()
 
-if __name__ == "__main__":
+def main():
     app = Application()
     app.start()
+
+if __name__ == "__main__":
+    main()
+

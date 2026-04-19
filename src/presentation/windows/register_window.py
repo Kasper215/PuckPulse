@@ -67,7 +67,7 @@ class RegisterWindow:
         new_user = self.auth_service.register(login, password, role)
         if new_user:
             if role == "coach" and self.club:
-                from src.domain.entities.coach import Coach
+                from domain.entities.coach import Coach
                 import random
                 # Create a coach entity for the new user
                 new_coach = Coach(login, login, random.randint(25, 60), "Level 1", 0, "N/A")

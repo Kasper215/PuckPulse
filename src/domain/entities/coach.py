@@ -1,4 +1,4 @@
-from src.domain.entities.person import Person
+from domain.entities.person import Person
 
 class Coach(Person):
     def __init__(self, person_id: str, full_name: str, age: int, qualification: str, experience_years: int, phone: str):

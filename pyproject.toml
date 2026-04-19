@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "puckpulse"
+version = "1.0.0"
+description = "Система управления хоккейным клубом"
+authors = [
+    {name = "Danii", email = "danii@example.com"}
+]
+dependencies = []
+requires-python = ">=3.10"
+
+[project.scripts]
+puckpulse = "main:main"

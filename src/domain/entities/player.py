@@ -1,5 +1,5 @@
-from src.domain.entities.person import Person
-from src.domain.entities.stats_holder import StatsHolder
+from domain.entities.person import Person
+from domain.entities.stats_holder import StatsHolder
 
 class Player(Person, StatsHolder):
     def __init__(self, person_id: str, full_name: str, age: int, position: str, number: int, goals: int = 0, assists: int = 0, penalty_minutes: int = 0, contract_end: str = "2025-01-01", is_disqualified: bool = False):

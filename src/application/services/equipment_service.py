@@ -1,4 +1,4 @@
-from src.domain.entities.issued_equipment import IssuedEquipment
+from domain.entities.issued_equipment import IssuedEquipment
 import datetime
 
 class EquipmentService:

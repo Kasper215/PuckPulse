@@ -13,4 +13,5 @@ class IssuedEquipment:
 
     @staticmethod
     def from_dict(data):
+        # We handle both old (date only) and new (with time) formats
         return IssuedEquipment(data["equipment_name"], data["issue_date"], data["player_id"])

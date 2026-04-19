@@ -21,9 +21,20 @@ imports:
     <a href="#_collections_abc">_collections_abc</a>
  &#8226;   <a href="#_weakrefset">_weakrefset</a>
  &#8226;   <a href="#abc">abc</a>
+ &#8226;   <a href="#application.services.auth_service">application.services.auth_service</a>
+ &#8226;   <a href="#application.services.equipment_service">application.services.equipment_service</a>
+ &#8226;   <a href="#application.services.file_logger">application.services.file_logger</a>
+ &#8226;   <a href="#application.services.player_service">application.services.player_service</a>
  &#8226;   <a href="#codecs">codecs</a>
  &#8226;   <a href="#collections">collections</a>
  &#8226;   <a href="#copyreg">copyreg</a>
+ &#8226;   <a href="#domain.entities.coach">domain.entities.coach</a>
+ &#8226;   <a href="#domain.entities.hockey_club">domain.entities.hockey_club</a>
+ &#8226;   <a href="#domain.entities.issued_equipment">domain.entities.issued_equipment</a>
+ &#8226;   <a href="#domain.entities.match">domain.entities.match</a>
+ &#8226;   <a href="#domain.entities.player">domain.entities.player</a>
+ &#8226;   <a href="#domain.entities.user">domain.entities.user</a>
+ &#8226;   <a href="#domain.entities.warehouse_item">domain.entities.warehouse_item</a>
  &#8226;   <a href="#encodings">encodings</a>
  &#8226;   <a href="#encodings._win_cp_codecs">encodings._win_cp_codecs</a>
  &#8226;   <a href="#encodings.aliases">encodings.aliases</a>
@@ -151,6 +162,7 @@ imports:
  &#8226;   <a href="#functools">functools</a>
  &#8226;   <a href="#genericpath">genericpath</a>
  &#8226;   <a href="#heapq">heapq</a>
+ &#8226;   <a href="#infrastructure.file_system.json_helper">infrastructure.file_system.json_helper</a>
  &#8226;   <a href="#io">io</a>
  &#8226;   <a href="#keyword">keyword</a>
  &#8226;   <a href="#linecache">linecache</a>
@@ -159,6 +171,9 @@ imports:
  &#8226;   <a href="#operator">operator</a>
  &#8226;   <a href="#os">os</a>
  &#8226;   <a href="#posixpath">posixpath</a>
+ &#8226;   <a href="#presentation.windows.admin_window">presentation.windows.admin_window</a>
+ &#8226;   <a href="#presentation.windows.login_window">presentation.windows.login_window</a>
+ &#8226;   <a href="#presentation.windows.user_window">presentation.windows.user_window</a>
  &#8226;   <a href="#pyi_rth__tkinter.py">pyi_rth__tkinter.py</a>
  &#8226;   <a href="#pyi_rth_inspect.py">pyi_rth_inspect.py</a>
  &#8226;   <a href="#re">re</a>
@@ -168,22 +183,6 @@ imports:
  &#8226;   <a href="#re._parser">re._parser</a>
  &#8226;   <a href="#reprlib">reprlib</a>
  &#8226;   <a href="#shutil">shutil</a>
- &#8226;   <a href="#src.application.services.auth_service">src.application.services.auth_service</a>
- &#8226;   <a href="#src.application.services.equipment_service">src.application.services.equipment_service</a>
- &#8226;   <a href="#src.application.services.file_logger">src.application.services.file_logger</a>
- &#8226;   <a href="#src.application.services.player_service">src.application.services.player_service</a>
- &#8226;   <a href="#src.domain.entities.coach">src.domain.entities.coach</a>
- &#8226;   <a href="#src.domain.entities.hockey_club">src.domain.entities.hockey_club</a>
- &#8226;   <a href="#src.domain.entities.issued_equipment">src.domain.entities.issued_equipment</a>
- &#8226;   <a href="#src.domain.entities.match">src.domain.entities.match</a>
- &#8226;   <a href="#src.domain.entities.player">src.domain.entities.player</a>
- &#8226;   <a href="#src.domain.entities.user">src.domain.entities.user</a>
- &#8226;   <a href="#src.domain.entities.warehouse_item">src.domain.entities.warehouse_item</a>
- &#8226;   <a href="#src.infrastructure.file_system.json_helper">src.infrastructure.file_system.json_helper</a>
- &#8226;   <a href="#src.presentation.windows.admin_window">src.presentation.windows.admin_window</a>
- &#8226;   <a href="#src.presentation.windows.login_window">src.presentation.windows.login_window</a>
- &#8226;   <a href="#src.presentation.windows.user_window">src.presentation.windows.user_window</a>
- &#8226;   <a href="#src.utils.resource_helper">src.utils.resource_helper</a>
  &#8226;   <a href="#sre_compile">sre_compile</a>
  &#8226;   <a href="#sre_constants">sre_constants</a>
  &#8226;   <a href="#sre_parse">sre_parse</a>
@@ -193,6 +192,7 @@ imports:
  &#8226;   <a href="#tkinter.messagebox">tkinter.messagebox</a>
  &#8226;   <a href="#traceback">traceback</a>
  &#8226;   <a href="#types">types</a>
+ &#8226;   <a href="#utils.resource_helper">utils.resource_helper</a>
  &#8226;   <a href="#warnings">warnings</a>
  &#8226;   <a href="#weakref">weakref</a>
 
@@ -1205,6 +1205,11 @@ imported by:
     <a href="#_collections_abc">_collections_abc</a>
  &#8226;   <a href="#contextlib">contextlib</a>
  &#8226;   <a href="#dataclasses">dataclasses</a>
+ &#8226;   <a href="#domain.entities.person">domain.entities.person</a>
+ &#8226;   <a href="#domain.entities.stats_holder">domain.entities.stats_holder</a>
+ &#8226;   <a href="#domain.interfaces.iauth_service">domain.interfaces.iauth_service</a>
+ &#8226;   <a href="#domain.interfaces.iclub_service">domain.interfaces.iclub_service</a>
+ &#8226;   <a href="#domain.interfaces.ilogger">domain.interfaces.ilogger</a>
  &#8226;   <a href="#email._policybase">email._policybase</a>
  &#8226;   <a href="#functools">functools</a>
  &#8226;   <a href="#importlib._abc">importlib._abc</a>
@@ -1217,8 +1222,6 @@ imported by:
  &#8226;   <a href="#numbers">numbers</a>
  &#8226;   <a href="#os">os</a>
  &#8226;   <a href="#selectors">selectors</a>
- &#8226;   <a href="#src.domain.entities.person">src.domain.entities.person</a>
- &#8226;   <a href="#src.domain.entities.stats_holder">src.domain.entities.stats_holder</a>
  &#8226;   <a href="#typing">typing</a>
 
   </div>
@@ -1247,6 +1250,109 @@ imported by:
  &#8226;   <a href="#functools">functools</a>
  &#8226;   <a href="#inspect">inspect</a>
  &#8226;   <a href="#typing">typing</a>
+
+  </div>
+
+</div>
+
+<div class="node">
+  <a name="application"></a>
+  <a target="code" href="///C:/Users/danii/Desktop/hockey_club_system/src/application/__init__.py" type="text/plain"><tt>application</tt></a>
+<span class="moduletype">Package</span>  <div class="import">
+imported by:
+    <a href="#application.services">application.services</a>
+
+  </div>
+
+</div>
+
+<div class="node">
+  <a name="application.services"></a>
+  <a target="code" href="///C:/Users/danii/Desktop/hockey_club_system/src/application/services/__init__.py" type="text/plain"><tt>application.services</tt></a>
+<span class="moduletype">Package</span>  <div class="import">
+imports:
+    <a href="#application">application</a>
+
+  </div>
+  <div class="import">
+imported by:
+    <a href="#application.services.auth_service">application.services.auth_service</a>
+ &#8226;   <a href="#application.services.equipment_service">application.services.equipment_service</a>
+ &#8226;   <a href="#application.services.file_logger">application.services.file_logger</a>
+ &#8226;   <a href="#application.services.player_service">application.services.player_service</a>
+
+  </div>
+
+</div>
+
+<div class="node">
+  <a name="application.services.auth_service"></a>
+  <a target="code" href="///C:/Users/danii/Desktop/hockey_club_system/src/application/services/auth_service.py" type="text/plain"><tt>application.services.auth_service</tt></a>
+<span class="moduletype">SourceModule</span>  <div class="import">
+imports:
+    <a href="#application.services">application.services</a>
+ &#8226;   <a href="#domain.entities.user">domain.entities.user</a>
+ &#8226;   <a href="#domain.interfaces.iauth_service">domain.interfaces.iauth_service</a>
+
+  </div>
+  <div class="import">
+imported by:
+    <a href="#main.py">main.py</a>
+
+  </div>
+
+</div>
+
+<div class="node">
+  <a name="application.services.equipment_service"></a>
+  <a target="code" href="///C:/Users/danii/Desktop/hockey_club_system/src/application/services/equipment_service.py" type="text/plain"><tt>application.services.equipment_service</tt></a>
+<span class="moduletype">SourceModule</span>  <div class="import">
+imports:
+    <a href="#application.services">application.services</a>
+ &#8226;   <a href="#datetime">datetime</a>
+ &#8226;   <a href="#domain.entities.issued_equipment">domain.entities.issued_equipment</a>
+
+  </div>
+  <div class="import">
+imported by:
+    <a href="#main.py">main.py</a>
+
+  </div>
+
+</div>
+
+<div class="node">
+  <a name="application.services.file_logger"></a>
+  <a target="code" href="///C:/Users/danii/Desktop/hockey_club_system/src/application/services/file_logger.py" type="text/plain"><tt>application.services.file_logger</tt></a>
+<span class="moduletype">SourceModule</span>  <div class="import">
+imports:
+    <a href="#application.services">application.services</a>
+ &#8226;   <a href="#datetime">datetime</a>
+ &#8226;   <a href="#domain.interfaces.ilogger">domain.interfaces.ilogger</a>
+ &#8226;   <a href="#os">os</a>
+
+  </div>
+  <div class="import">
+imported by:
+    <a href="#main.py">main.py</a>
+
+  </div>
+
+</div>
+
+<div class="node">
+  <a name="application.services.player_service"></a>
+  <a target="code" href="///C:/Users/danii/Desktop/hockey_club_system/src/application/services/player_service.py" type="text/plain"><tt>application.services.player_service</tt></a>
+<span class="moduletype">SourceModule</span>  <div class="import">
+imports:
+    <a href="#application.services">application.services</a>
+ &#8226;   <a href="#domain.entities.player">domain.entities.player</a>
+ &#8226;   <a href="#domain.interfaces.iclub_service">domain.interfaces.iclub_service</a>
+
+  </div>
+  <div class="import">
+imported by:
+    <a href="#main.py">main.py</a>
 
   </div>
 
@@ -1944,13 +2050,13 @@ imports:
   <div class="import">
 imported by:
     <a href="#_strptime">_strptime</a>
+ &#8226;   <a href="#application.services.equipment_service">application.services.equipment_service</a>
+ &#8226;   <a href="#application.services.file_logger">application.services.file_logger</a>
  &#8226;   <a href="#calendar">calendar</a>
  &#8226;   <a href="#email.utils">email.utils</a>
  &#8226;   <a href="#http.cookiejar">http.cookiejar</a>
- &#8226;   <a href="#src.application.services.equipment_service">src.application.services.equipment_service</a>
- &#8226;   <a href="#src.application.services.file_logger">src.application.services.file_logger</a>
- &#8226;   <a href="#src.presentation.windows.admin_window">src.presentation.windows.admin_window</a>
- &#8226;   <a href="#src.presentation.windows.issue_equipment_window">src.presentation.windows.issue_equipment_window</a>
+ &#8226;   <a href="#presentation.windows.admin_window">presentation.windows.admin_window</a>
+ &#8226;   <a href="#presentation.windows.issue_equipment_window">presentation.windows.issue_equipment_window</a>
 
   </div>
 
@@ -2012,6 +2118,286 @@ imports:
   <div class="import">
 imported by:
     <a href="#inspect">inspect</a>
+
+  </div>
+
+</div>
+
+<div class="node">
+  <a name="domain"></a>
+  <a target="code" href="///C:/Users/danii/Desktop/hockey_club_system/src/domain/__init__.py" type="text/plain"><tt>domain</tt></a>
+<span class="moduletype">Package</span>  <div class="import">
+imported by:
+    <a href="#domain.entities">domain.entities</a>
+ &#8226;   <a href="#domain.interfaces">domain.interfaces</a>
+
+  </div>
+
+</div>
+
+<div class="node">
+  <a name="domain.entities"></a>
+  <a target="code" href="///C:/Users/danii/Desktop/hockey_club_system/src/domain/entities/__init__.py" type="text/plain"><tt>domain.entities</tt></a>
+<span class="moduletype">Package</span>  <div class="import">
+imports:
+    <a href="#domain">domain</a>
+
+  </div>
+  <div class="import">
+imported by:
+    <a href="#domain.entities.coach">domain.entities.coach</a>
+ &#8226;   <a href="#domain.entities.hockey_club">domain.entities.hockey_club</a>
+ &#8226;   <a href="#domain.entities.issued_equipment">domain.entities.issued_equipment</a>
+ &#8226;   <a href="#domain.entities.match">domain.entities.match</a>
+ &#8226;   <a href="#domain.entities.person">domain.entities.person</a>
+ &#8226;   <a href="#domain.entities.player">domain.entities.player</a>
+ &#8226;   <a href="#domain.entities.stats_holder">domain.entities.stats_holder</a>
+ &#8226;   <a href="#domain.entities.user">domain.entities.user</a>
+ &#8226;   <a href="#domain.entities.warehouse_item">domain.entities.warehouse_item</a>
+
+  </div>
+
+</div>
+
+<div class="node">
+  <a name="domain.entities.coach"></a>
+  <a target="code" href="///C:/Users/danii/Desktop/hockey_club_system/src/domain/entities/coach.py" type="text/plain"><tt>domain.entities.coach</tt></a>
+<span class="moduletype">SourceModule</span>  <div class="import">
+imports:
+    <a href="#domain.entities">domain.entities</a>
+ &#8226;   <a href="#domain.entities.person">domain.entities.person</a>
+
+  </div>
+  <div class="import">
+imported by:
+    <a href="#domain.entities.hockey_club">domain.entities.hockey_club</a>
+ &#8226;   <a href="#main.py">main.py</a>
+ &#8226;   <a href="#presentation.windows.admin_window">presentation.windows.admin_window</a>
+ &#8226;   <a href="#presentation.windows.register_window">presentation.windows.register_window</a>
+
+  </div>
+
+</div>
+
+<div class="node">
+  <a name="domain.entities.hockey_club"></a>
+  <a target="code" href="///C:/Users/danii/Desktop/hockey_club_system/src/domain/entities/hockey_club.py" type="text/plain"><tt>domain.entities.hockey_club</tt></a>
+<span class="moduletype">SourceModule</span>  <div class="import">
+imports:
+    <a href="#domain.entities">domain.entities</a>
+ &#8226;   <a href="#domain.entities.coach">domain.entities.coach</a>
+ &#8226;   <a href="#domain.entities.issued_equipment">domain.entities.issued_equipment</a>
+ &#8226;   <a href="#domain.entities.match">domain.entities.match</a>
+ &#8226;   <a href="#domain.entities.player">domain.entities.player</a>
+ &#8226;   <a href="#domain.entities.user">domain.entities.user</a>
+ &#8226;   <a href="#domain.entities.warehouse_item">domain.entities.warehouse_item</a>
+ &#8226;   <a href="#typing">typing</a>
+
+  </div>
+  <div class="import">
+imported by:
+    <a href="#main.py">main.py</a>
+
+  </div>
+
+</div>
+
+<div class="node">
+  <a name="domain.entities.issued_equipment"></a>
+  <a target="code" href="///C:/Users/danii/Desktop/hockey_club_system/src/domain/entities/issued_equipment.py" type="text/plain"><tt>domain.entities.issued_equipment</tt></a>
+<span class="moduletype">SourceModule</span>  <div class="import">
+imports:
+    <a href="#domain.entities">domain.entities</a>
+
+  </div>
+  <div class="import">
+imported by:
+    <a href="#application.services.equipment_service">application.services.equipment_service</a>
+ &#8226;   <a href="#domain.entities.hockey_club">domain.entities.hockey_club</a>
+ &#8226;   <a href="#main.py">main.py</a>
+ &#8226;   <a href="#presentation.windows.admin_window">presentation.windows.admin_window</a>
+ &#8226;   <a href="#presentation.windows.issue_equipment_window">presentation.windows.issue_equipment_window</a>
+
+  </div>
+
+</div>
+
+<div class="node">
+  <a name="domain.entities.match"></a>
+  <a target="code" href="///C:/Users/danii/Desktop/hockey_club_system/src/domain/entities/match.py" type="text/plain"><tt>domain.entities.match</tt></a>
+<span class="moduletype">SourceModule</span>  <div class="import">
+imports:
+    <a href="#domain.entities">domain.entities</a>
+ &#8226;   <a href="#domain.entities.player">domain.entities.player</a>
+ &#8226;   <a href="#typing">typing</a>
+
+  </div>
+  <div class="import">
+imported by:
+    <a href="#domain.entities.hockey_club">domain.entities.hockey_club</a>
+ &#8226;   <a href="#main.py">main.py</a>
+ &#8226;   <a href="#presentation.windows.admin_window">presentation.windows.admin_window</a>
+
+  </div>
+
+</div>
+
+<div class="node">
+  <a name="domain.entities.person"></a>
+  <a target="code" href="///C:/Users/danii/Desktop/hockey_club_system/src/domain/entities/person.py" type="text/plain"><tt>domain.entities.person</tt></a>
+<span class="moduletype">SourceModule</span>  <div class="import">
+imports:
+    <a href="#abc">abc</a>
+ &#8226;   <a href="#domain.entities">domain.entities</a>
+
+  </div>
+  <div class="import">
+imported by:
+    <a href="#domain.entities.coach">domain.entities.coach</a>
+ &#8226;   <a href="#domain.entities.player">domain.entities.player</a>
+
+  </div>
+
+</div>
+
+<div class="node">
+  <a name="domain.entities.player"></a>
+  <a target="code" href="///C:/Users/danii/Desktop/hockey_club_system/src/domain/entities/player.py" type="text/plain"><tt>domain.entities.player</tt></a>
+<span class="moduletype">SourceModule</span>  <div class="import">
+imports:
+    <a href="#domain.entities">domain.entities</a>
+ &#8226;   <a href="#domain.entities.person">domain.entities.person</a>
+ &#8226;   <a href="#domain.entities.stats_holder">domain.entities.stats_holder</a>
+
+  </div>
+  <div class="import">
+imported by:
+    <a href="#application.services.player_service">application.services.player_service</a>
+ &#8226;   <a href="#domain.entities.hockey_club">domain.entities.hockey_club</a>
+ &#8226;   <a href="#domain.entities.match">domain.entities.match</a>
+ &#8226;   <a href="#main.py">main.py</a>
+ &#8226;   <a href="#presentation.windows.admin_window">presentation.windows.admin_window</a>
+
+  </div>
+
+</div>
+
+<div class="node">
+  <a name="domain.entities.stats_holder"></a>
+  <a target="code" href="///C:/Users/danii/Desktop/hockey_club_system/src/domain/entities/stats_holder.py" type="text/plain"><tt>domain.entities.stats_holder</tt></a>
+<span class="moduletype">SourceModule</span>  <div class="import">
+imports:
+    <a href="#abc">abc</a>
+ &#8226;   <a href="#domain.entities">domain.entities</a>
+
+  </div>
+  <div class="import">
+imported by:
+    <a href="#domain.entities.player">domain.entities.player</a>
+
+  </div>
+
+</div>
+
+<div class="node">
+  <a name="domain.entities.user"></a>
+  <a target="code" href="///C:/Users/danii/Desktop/hockey_club_system/src/domain/entities/user.py" type="text/plain"><tt>domain.entities.user</tt></a>
+<span class="moduletype">SourceModule</span>  <div class="import">
+imports:
+    <a href="#domain.entities">domain.entities</a>
+
+  </div>
+  <div class="import">
+imported by:
+    <a href="#application.services.auth_service">application.services.auth_service</a>
+ &#8226;   <a href="#domain.entities.hockey_club">domain.entities.hockey_club</a>
+ &#8226;   <a href="#main.py">main.py</a>
+
+  </div>
+
+</div>
+
+<div class="node">
+  <a name="domain.entities.warehouse_item"></a>
+  <a target="code" href="///C:/Users/danii/Desktop/hockey_club_system/src/domain/entities/warehouse_item.py" type="text/plain"><tt>domain.entities.warehouse_item</tt></a>
+<span class="moduletype">SourceModule</span>  <div class="import">
+imports:
+    <a href="#domain.entities">domain.entities</a>
+
+  </div>
+  <div class="import">
+imported by:
+    <a href="#domain.entities.hockey_club">domain.entities.hockey_club</a>
+ &#8226;   <a href="#main.py">main.py</a>
+
+  </div>
+
+</div>
+
+<div class="node">
+  <a name="domain.interfaces"></a>
+  <a target="code" href="-" type="text/plain"><tt>domain.interfaces</tt></a>
+<span class="moduletype">NamespacePackage</span>  <div class="import">
+imports:
+    <a href="#domain">domain</a>
+
+  </div>
+  <div class="import">
+imported by:
+    <a href="#domain.interfaces.iauth_service">domain.interfaces.iauth_service</a>
+ &#8226;   <a href="#domain.interfaces.iclub_service">domain.interfaces.iclub_service</a>
+ &#8226;   <a href="#domain.interfaces.ilogger">domain.interfaces.ilogger</a>
+
+  </div>
+
+</div>
+
+<div class="node">
+  <a name="domain.interfaces.iauth_service"></a>
+  <a target="code" href="///C:/Users/danii/Desktop/hockey_club_system/src/domain/interfaces/iauth_service.py" type="text/plain"><tt>domain.interfaces.iauth_service</tt></a>
+<span class="moduletype">SourceModule</span>  <div class="import">
+imports:
+    <a href="#abc">abc</a>
+ &#8226;   <a href="#domain.interfaces">domain.interfaces</a>
+
+  </div>
+  <div class="import">
+imported by:
+    <a href="#application.services.auth_service">application.services.auth_service</a>
+
+  </div>
+
+</div>
+
+<div class="node">
+  <a name="domain.interfaces.iclub_service"></a>
+  <a target="code" href="///C:/Users/danii/Desktop/hockey_club_system/src/domain/interfaces/iclub_service.py" type="text/plain"><tt>domain.interfaces.iclub_service</tt></a>
+<span class="moduletype">SourceModule</span>  <div class="import">
+imports:
+    <a href="#abc">abc</a>
+ &#8226;   <a href="#domain.interfaces">domain.interfaces</a>
+
+  </div>
+  <div class="import">
+imported by:
+    <a href="#application.services.player_service">application.services.player_service</a>
+
+  </div>
+
+</div>
+
+<div class="node">
+  <a name="domain.interfaces.ilogger"></a>
+  <a target="code" href="///C:/Users/danii/Desktop/hockey_club_system/src/domain/interfaces/ilogger.py" type="text/plain"><tt>domain.interfaces.ilogger</tt></a>
+<span class="moduletype">SourceModule</span>  <div class="import">
+imports:
+    <a href="#abc">abc</a>
+ &#8226;   <a href="#domain.interfaces">domain.interfaces</a>
+
+  </div>
+  <div class="import">
+imported by:
+    <a href="#application.services.file_logger">application.services.file_logger</a>
 
   </div>
 
@@ -5971,6 +6357,51 @@ imported by:
 </div>
 
 <div class="node">
+  <a name="infrastructure"></a>
+  <a target="code" href="///C:/Users/danii/Desktop/hockey_club_system/src/infrastructure/__init__.py" type="text/plain"><tt>infrastructure</tt></a>
+<span class="moduletype">Package</span>  <div class="import">
+imported by:
+    <a href="#infrastructure.file_system">infrastructure.file_system</a>
+
+  </div>
+
+</div>
+
+<div class="node">
+  <a name="infrastructure.file_system"></a>
+  <a target="code" href="///C:/Users/danii/Desktop/hockey_club_system/src/infrastructure/file_system/__init__.py" type="text/plain"><tt>infrastructure.file_system</tt></a>
+<span class="moduletype">Package</span>  <div class="import">
+imports:
+    <a href="#infrastructure">infrastructure</a>
+
+  </div>
+  <div class="import">
+imported by:
+    <a href="#infrastructure.file_system.json_helper">infrastructure.file_system.json_helper</a>
+
+  </div>
+
+</div>
+
+<div class="node">
+  <a name="infrastructure.file_system.json_helper"></a>
+  <a target="code" href="///C:/Users/danii/Desktop/hockey_club_system/src/infrastructure/file_system/json_helper.py" type="text/plain"><tt>infrastructure.file_system.json_helper</tt></a>
+<span class="moduletype">SourceModule</span>  <div class="import">
+imports:
+    <a href="#infrastructure.file_system">infrastructure.file_system</a>
+ &#8226;   <a href="#json">json</a>
+ &#8226;   <a href="#os">os</a>
+
+  </div>
+  <div class="import">
+imported by:
+    <a href="#main.py">main.py</a>
+
+  </div>
+
+</div>
+
+<div class="node">
   <a name="inspect"></a>
   <a target="code" href="///C:/Users/danii/AppData/Local/Programs/Python/Python314/Lib/inspect.py" type="text/plain"><tt>inspect</tt></a>
 <span class="moduletype">SourceModule</span>  <div class="import">
@@ -6132,10 +6563,10 @@ imports:
   <div class="import">
 imported by:
     <a href="#importlib.metadata">importlib.metadata</a>
+ &#8226;   <a href="#infrastructure.file_system.json_helper">infrastructure.file_system.json_helper</a>
  &#8226;   <a href="#json.decoder">json.decoder</a>
  &#8226;   <a href="#json.encoder">json.encoder</a>
  &#8226;   <a href="#json.scanner">json.scanner</a>
- &#8226;   <a href="#src.infrastructure.file_system.json_helper">src.infrastructure.file_system.json_helper</a>
 
   </div>
 
@@ -6528,6 +6959,7 @@ imports:
 imported by:
     <a href="#_colorize">_colorize</a>
  &#8226;   <a href="#_strptime">_strptime</a>
+ &#8226;   <a href="#application.services.file_logger">application.services.file_logger</a>
  &#8226;   <a href="#argparse">argparse</a>
  &#8226;   <a href="#bz2">bz2</a>
  &#8226;   <a href="#compression.zstd._zstdfile">compression.zstd._zstdfile</a>
@@ -6545,6 +6977,7 @@ imported by:
  &#8226;   <a href="#importlib.metadata._meta">importlib.metadata._meta</a>
  &#8226;   <a href="#importlib.resources._common">importlib.resources._common</a>
  &#8226;   <a href="#importlib.resources.abc">importlib.resources.abc</a>
+ &#8226;   <a href="#infrastructure.file_system.json_helper">infrastructure.file_system.json_helper</a>
  &#8226;   <a href="#inspect">inspect</a>
  &#8226;   <a href="#linecache">linecache</a>
  &#8226;   <a href="#locale">locale</a>
@@ -6558,16 +6991,13 @@ imported by:
  &#8226;   <a href="#pathlib">pathlib</a>
  &#8226;   <a href="#pathlib._os">pathlib._os</a>
  &#8226;   <a href="#posixpath">posixpath</a>
+ &#8226;   <a href="#presentation.windows.user_window">presentation.windows.user_window</a>
  &#8226;   <a href="#py_compile">py_compile</a>
  &#8226;   <a href="#pyi_rth__tkinter.py">pyi_rth__tkinter.py</a>
  &#8226;   <a href="#pyi_rth_inspect.py">pyi_rth_inspect.py</a>
  &#8226;   <a href="#random">random</a>
  &#8226;   <a href="#shutil">shutil</a>
  &#8226;   <a href="#socket">socket</a>
- &#8226;   <a href="#src.application.services.file_logger">src.application.services.file_logger</a>
- &#8226;   <a href="#src.infrastructure.file_system.json_helper">src.infrastructure.file_system.json_helper</a>
- &#8226;   <a href="#src.presentation.windows.user_window">src.presentation.windows.user_window</a>
- &#8226;   <a href="#src.utils.resource_helper">src.utils.resource_helper</a>
  &#8226;   <a href="#ssl">ssl</a>
  &#8226;   <a href="#subprocess">subprocess</a>
  &#8226;   <a href="#tarfile">tarfile</a>
@@ -6576,6 +7006,7 @@ imported by:
  &#8226;   <a href="#tkinter">tkinter</a>
  &#8226;   <a href="#tkinter.filedialog">tkinter.filedialog</a>
  &#8226;   <a href="#urllib.request">urllib.request</a>
+ &#8226;   <a href="#utils.resource_helper">utils.resource_helper</a>
  &#8226;   <a href="#zipfile">zipfile</a>
  &#8226;   <a href="#zipfile._path.glob">zipfile._path.glob</a>
 
@@ -6763,6 +7194,248 @@ imported by:
 </div>
 
 <div class="node">
+  <a name="presentation"></a>
+  <a target="code" href="///C:/Users/danii/Desktop/hockey_club_system/src/presentation/__init__.py" type="text/plain"><tt>presentation</tt></a>
+<span class="moduletype">Package</span>  <div class="import">
+imported by:
+    <a href="#presentation.windows">presentation.windows</a>
+
+  </div>
+
+</div>
+
+<div class="node">
+  <a name="presentation.windows"></a>
+  <a target="code" href="///C:/Users/danii/Desktop/hockey_club_system/src/presentation/windows/__init__.py" type="text/plain"><tt>presentation.windows</tt></a>
+<span class="moduletype">Package</span>  <div class="import">
+imports:
+    <a href="#presentation">presentation</a>
+
+  </div>
+  <div class="import">
+imported by:
+    <a href="#presentation.windows.add_coach_window">presentation.windows.add_coach_window</a>
+ &#8226;   <a href="#presentation.windows.add_match_window">presentation.windows.add_match_window</a>
+ &#8226;   <a href="#presentation.windows.add_player_window">presentation.windows.add_player_window</a>
+ &#8226;   <a href="#presentation.windows.admin_window">presentation.windows.admin_window</a>
+ &#8226;   <a href="#presentation.windows.issue_equipment_window">presentation.windows.issue_equipment_window</a>
+ &#8226;   <a href="#presentation.windows.login_window">presentation.windows.login_window</a>
+ &#8226;   <a href="#presentation.windows.player_details_window">presentation.windows.player_details_window</a>
+ &#8226;   <a href="#presentation.windows.register_window">presentation.windows.register_window</a>
+ &#8226;   <a href="#presentation.windows.return_equipment_window">presentation.windows.return_equipment_window</a>
+ &#8226;   <a href="#presentation.windows.user_window">presentation.windows.user_window</a>
+
+  </div>
+
+</div>
+
+<div class="node">
+  <a name="presentation.windows.add_coach_window"></a>
+  <a target="code" href="///C:/Users/danii/Desktop/hockey_club_system/src/presentation/windows/add_coach_window.py" type="text/plain"><tt>presentation.windows.add_coach_window</tt></a>
+<span class="moduletype">SourceModule</span>  <div class="import">
+imports:
+    <a href="#presentation.windows">presentation.windows</a>
+ &#8226;   <a href="#tkinter">tkinter</a>
+ &#8226;   <a href="#tkinter.messagebox">tkinter.messagebox</a>
+
+  </div>
+  <div class="import">
+imported by:
+    <a href="#presentation.windows.admin_window">presentation.windows.admin_window</a>
+
+  </div>
+
+</div>
+
+<div class="node">
+  <a name="presentation.windows.add_match_window"></a>
+  <a target="code" href="///C:/Users/danii/Desktop/hockey_club_system/src/presentation/windows/add_match_window.py" type="text/plain"><tt>presentation.windows.add_match_window</tt></a>
+<span class="moduletype">SourceModule</span>  <div class="import">
+imports:
+    <a href="#presentation.windows">presentation.windows</a>
+ &#8226;   <a href="#tkinter">tkinter</a>
+ &#8226;   <a href="#tkinter.messagebox">tkinter.messagebox</a>
+
+  </div>
+  <div class="import">
+imported by:
+    <a href="#presentation.windows.admin_window">presentation.windows.admin_window</a>
+
+  </div>
+
+</div>
+
+<div class="node">
+  <a name="presentation.windows.add_player_window"></a>
+  <a target="code" href="///C:/Users/danii/Desktop/hockey_club_system/src/presentation/windows/add_player_window.py" type="text/plain"><tt>presentation.windows.add_player_window</tt></a>
+<span class="moduletype">SourceModule</span>  <div class="import">
+imports:
+    <a href="#presentation.windows">presentation.windows</a>
+ &#8226;   <a href="#tkinter">tkinter</a>
+ &#8226;   <a href="#tkinter.messagebox">tkinter.messagebox</a>
+ &#8226;   <a href="#tkinter.ttk">tkinter.ttk</a>
+
+  </div>
+  <div class="import">
+imported by:
+    <a href="#presentation.windows.admin_window">presentation.windows.admin_window</a>
+
+  </div>
+
+</div>
+
+<div class="node">
+  <a name="presentation.windows.admin_window"></a>
+  <a target="code" href="///C:/Users/danii/Desktop/hockey_club_system/src/presentation/windows/admin_window.py" type="text/plain"><tt>presentation.windows.admin_window</tt></a>
+<span class="moduletype">SourceModule</span>  <div class="import">
+imports:
+    <a href="#datetime">datetime</a>
+ &#8226;   <a href="#domain.entities.coach">domain.entities.coach</a>
+ &#8226;   <a href="#domain.entities.issued_equipment">domain.entities.issued_equipment</a>
+ &#8226;   <a href="#domain.entities.match">domain.entities.match</a>
+ &#8226;   <a href="#domain.entities.player">domain.entities.player</a>
+ &#8226;   <a href="#presentation.windows">presentation.windows</a>
+ &#8226;   <a href="#presentation.windows.add_coach_window">presentation.windows.add_coach_window</a>
+ &#8226;   <a href="#presentation.windows.add_match_window">presentation.windows.add_match_window</a>
+ &#8226;   <a href="#presentation.windows.add_player_window">presentation.windows.add_player_window</a>
+ &#8226;   <a href="#presentation.windows.issue_equipment_window">presentation.windows.issue_equipment_window</a>
+ &#8226;   <a href="#presentation.windows.player_details_window">presentation.windows.player_details_window</a>
+ &#8226;   <a href="#presentation.windows.return_equipment_window">presentation.windows.return_equipment_window</a>
+ &#8226;   <a href="#tkinter">tkinter</a>
+ &#8226;   <a href="#tkinter.messagebox">tkinter.messagebox</a>
+ &#8226;   <a href="#tkinter.ttk">tkinter.ttk</a>
+ &#8226;   <a href="#utils.resource_helper">utils.resource_helper</a>
+
+  </div>
+  <div class="import">
+imported by:
+    <a href="#main.py">main.py</a>
+
+  </div>
+
+</div>
+
+<div class="node">
+  <a name="presentation.windows.issue_equipment_window"></a>
+  <a target="code" href="///C:/Users/danii/Desktop/hockey_club_system/src/presentation/windows/issue_equipment_window.py" type="text/plain"><tt>presentation.windows.issue_equipment_window</tt></a>
+<span class="moduletype">SourceModule</span>  <div class="import">
+imports:
+    <a href="#datetime">datetime</a>
+ &#8226;   <a href="#domain.entities.issued_equipment">domain.entities.issued_equipment</a>
+ &#8226;   <a href="#presentation.windows">presentation.windows</a>
+ &#8226;   <a href="#tkinter">tkinter</a>
+ &#8226;   <a href="#tkinter.messagebox">tkinter.messagebox</a>
+ &#8226;   <a href="#tkinter.ttk">tkinter.ttk</a>
+
+  </div>
+  <div class="import">
+imported by:
+    <a href="#presentation.windows.admin_window">presentation.windows.admin_window</a>
+
+  </div>
+
+</div>
+
+<div class="node">
+  <a name="presentation.windows.login_window"></a>
+  <a target="code" href="///C:/Users/danii/Desktop/hockey_club_system/src/presentation/windows/login_window.py" type="text/plain"><tt>presentation.windows.login_window</tt></a>
+<span class="moduletype">SourceModule</span>  <div class="import">
+imports:
+    <a href="#presentation.windows">presentation.windows</a>
+ &#8226;   <a href="#presentation.windows.register_window">presentation.windows.register_window</a>
+ &#8226;   <a href="#sys">sys</a>
+ &#8226;   <a href="#tkinter">tkinter</a>
+ &#8226;   <a href="#tkinter.messagebox">tkinter.messagebox</a>
+ &#8226;   <a href="#utils.resource_helper">utils.resource_helper</a>
+
+  </div>
+  <div class="import">
+imported by:
+    <a href="#main.py">main.py</a>
+
+  </div>
+
+</div>
+
+<div class="node">
+  <a name="presentation.windows.player_details_window"></a>
+  <a target="code" href="///C:/Users/danii/Desktop/hockey_club_system/src/presentation/windows/player_details_window.py" type="text/plain"><tt>presentation.windows.player_details_window</tt></a>
+<span class="moduletype">SourceModule</span>  <div class="import">
+imports:
+    <a href="#presentation.windows">presentation.windows</a>
+ &#8226;   <a href="#tkinter">tkinter</a>
+ &#8226;   <a href="#tkinter.messagebox">tkinter.messagebox</a>
+
+  </div>
+  <div class="import">
+imported by:
+    <a href="#presentation.windows.admin_window">presentation.windows.admin_window</a>
+
+  </div>
+
+</div>
+
+<div class="node">
+  <a name="presentation.windows.register_window"></a>
+  <a target="code" href="///C:/Users/danii/Desktop/hockey_club_system/src/presentation/windows/register_window.py" type="text/plain"><tt>presentation.windows.register_window</tt></a>
+<span class="moduletype">SourceModule</span>  <div class="import">
+imports:
+    <a href="#domain.entities.coach">domain.entities.coach</a>
+ &#8226;   <a href="#presentation.windows">presentation.windows</a>
+ &#8226;   <a href="#random">random</a>
+ &#8226;   <a href="#sys">sys</a>
+ &#8226;   <a href="#tkinter">tkinter</a>
+ &#8226;   <a href="#tkinter.messagebox">tkinter.messagebox</a>
+
+  </div>
+  <div class="import">
+imported by:
+    <a href="#presentation.windows.login_window">presentation.windows.login_window</a>
+
+  </div>
+
+</div>
+
+<div class="node">
+  <a name="presentation.windows.return_equipment_window"></a>
+  <a target="code" href="///C:/Users/danii/Desktop/hockey_club_system/src/presentation/windows/return_equipment_window.py" type="text/plain"><tt>presentation.windows.return_equipment_window</tt></a>
+<span class="moduletype">SourceModule</span>  <div class="import">
+imports:
+    <a href="#presentation.windows">presentation.windows</a>
+ &#8226;   <a href="#tkinter">tkinter</a>
+ &#8226;   <a href="#tkinter.messagebox">tkinter.messagebox</a>
+
+  </div>
+  <div class="import">
+imported by:
+    <a href="#presentation.windows.admin_window">presentation.windows.admin_window</a>
+
+  </div>
+
+</div>
+
+<div class="node">
+  <a name="presentation.windows.user_window"></a>
+  <a target="code" href="///C:/Users/danii/Desktop/hockey_club_system/src/presentation/windows/user_window.py" type="text/plain"><tt>presentation.windows.user_window</tt></a>
+<span class="moduletype">SourceModule</span>  <div class="import">
+imports:
+    <a href="#os">os</a>
+ &#8226;   <a href="#presentation.windows">presentation.windows</a>
+ &#8226;   <a href="#tkinter">tkinter</a>
+ &#8226;   <a href="#tkinter.filedialog">tkinter.filedialog</a>
+ &#8226;   <a href="#tkinter.messagebox">tkinter.messagebox</a>
+ &#8226;   <a href="#tkinter.ttk">tkinter.ttk</a>
+
+  </div>
+  <div class="import">
+imported by:
+    <a href="#main.py">main.py</a>
+
+  </div>
+
+</div>
+
+<div class="node">
   <a name="pwd"></a>
   <a target="code" href="" type="text/plain"><tt>pwd</tt></a>
 <span class="moduletype">MissingModule</span>  <div class="import">
@@ -6847,7 +7520,7 @@ imports:
 imported by:
     <a href="#email.generator">email.generator</a>
  &#8226;   <a href="#email.utils">email.utils</a>
- &#8226;   <a href="#src.presentation.windows.register_window">src.presentation.windows.register_window</a>
+ &#8226;   <a href="#presentation.windows.register_window">presentation.windows.register_window</a>
  &#8226;   <a href="#statistics">statistics</a>
  &#8226;   <a href="#tempfile">tempfile</a>
 
@@ -7173,674 +7846,6 @@ imported by:
 </div>
 
 <div class="node">
-  <a name="src"></a>
-  <a target="code" href="///C:/Users/danii/Desktop/hockey_club_system/src/__init__.py" type="text/plain"><tt>src</tt></a>
-<span class="moduletype">Package</span>  <div class="import">
-imported by:
-    <a href="#src.application">src.application</a>
- &#8226;   <a href="#src.domain">src.domain</a>
- &#8226;   <a href="#src.infrastructure">src.infrastructure</a>
- &#8226;   <a href="#src.presentation">src.presentation</a>
- &#8226;   <a href="#src.utils">src.utils</a>
-
-  </div>
-
-</div>
-
-<div class="node">
-  <a name="src.application"></a>
-  <a target="code" href="///C:/Users/danii/Desktop/hockey_club_system/src/application/__init__.py" type="text/plain"><tt>src.application</tt></a>
-<span class="moduletype">Package</span>  <div class="import">
-imports:
-    <a href="#src">src</a>
-
-  </div>
-  <div class="import">
-imported by:
-    <a href="#src.application.services">src.application.services</a>
-
-  </div>
-
-</div>
-
-<div class="node">
-  <a name="src.application.services"></a>
-  <a target="code" href="///C:/Users/danii/Desktop/hockey_club_system/src/application/services/__init__.py" type="text/plain"><tt>src.application.services</tt></a>
-<span class="moduletype">Package</span>  <div class="import">
-imports:
-    <a href="#src.application">src.application</a>
-
-  </div>
-  <div class="import">
-imported by:
-    <a href="#src.application.services.auth_service">src.application.services.auth_service</a>
- &#8226;   <a href="#src.application.services.equipment_service">src.application.services.equipment_service</a>
- &#8226;   <a href="#src.application.services.file_logger">src.application.services.file_logger</a>
- &#8226;   <a href="#src.application.services.player_service">src.application.services.player_service</a>
-
-  </div>
-
-</div>
-
-<div class="node">
-  <a name="src.application.services.auth_service"></a>
-  <a target="code" href="///C:/Users/danii/Desktop/hockey_club_system/src/application/services/auth_service.py" type="text/plain"><tt>src.application.services.auth_service</tt></a>
-<span class="moduletype">SourceModule</span>  <div class="import">
-imports:
-    <a href="#src.application.services">src.application.services</a>
- &#8226;   <a href="#src.domain.entities.user">src.domain.entities.user</a>
-
-  </div>
-  <div class="import">
-imported by:
-    <a href="#main.py">main.py</a>
-
-  </div>
-
-</div>
-
-<div class="node">
-  <a name="src.application.services.equipment_service"></a>
-  <a target="code" href="///C:/Users/danii/Desktop/hockey_club_system/src/application/services/equipment_service.py" type="text/plain"><tt>src.application.services.equipment_service</tt></a>
-<span class="moduletype">SourceModule</span>  <div class="import">
-imports:
-    <a href="#datetime">datetime</a>
- &#8226;   <a href="#src.application.services">src.application.services</a>
- &#8226;   <a href="#src.domain.entities.issued_equipment">src.domain.entities.issued_equipment</a>
-
-  </div>
-  <div class="import">
-imported by:
-    <a href="#main.py">main.py</a>
-
-  </div>
-
-</div>
-
-<div class="node">
-  <a name="src.application.services.file_logger"></a>
-  <a target="code" href="///C:/Users/danii/Desktop/hockey_club_system/src/application/services/file_logger.py" type="text/plain"><tt>src.application.services.file_logger</tt></a>
-<span class="moduletype">SourceModule</span>  <div class="import">
-imports:
-    <a href="#datetime">datetime</a>
- &#8226;   <a href="#os">os</a>
- &#8226;   <a href="#src.application.services">src.application.services</a>
-
-  </div>
-  <div class="import">
-imported by:
-    <a href="#main.py">main.py</a>
-
-  </div>
-
-</div>
-
-<div class="node">
-  <a name="src.application.services.player_service"></a>
-  <a target="code" href="///C:/Users/danii/Desktop/hockey_club_system/src/application/services/player_service.py" type="text/plain"><tt>src.application.services.player_service</tt></a>
-<span class="moduletype">SourceModule</span>  <div class="import">
-imports:
-    <a href="#src.application.services">src.application.services</a>
- &#8226;   <a href="#src.domain.entities.player">src.domain.entities.player</a>
-
-  </div>
-  <div class="import">
-imported by:
-    <a href="#main.py">main.py</a>
-
-  </div>
-
-</div>
-
-<div class="node">
-  <a name="src.domain"></a>
-  <a target="code" href="///C:/Users/danii/Desktop/hockey_club_system/src/domain/__init__.py" type="text/plain"><tt>src.domain</tt></a>
-<span class="moduletype">Package</span>  <div class="import">
-imports:
-    <a href="#src">src</a>
-
-  </div>
-  <div class="import">
-imported by:
-    <a href="#src.domain.entities">src.domain.entities</a>
-
-  </div>
-
-</div>
-
-<div class="node">
-  <a name="src.domain.entities"></a>
-  <a target="code" href="///C:/Users/danii/Desktop/hockey_club_system/src/domain/entities/__init__.py" type="text/plain"><tt>src.domain.entities</tt></a>
-<span class="moduletype">Package</span>  <div class="import">
-imports:
-    <a href="#src.domain">src.domain</a>
-
-  </div>
-  <div class="import">
-imported by:
-    <a href="#src.domain.entities.coach">src.domain.entities.coach</a>
- &#8226;   <a href="#src.domain.entities.hockey_club">src.domain.entities.hockey_club</a>
- &#8226;   <a href="#src.domain.entities.issued_equipment">src.domain.entities.issued_equipment</a>
- &#8226;   <a href="#src.domain.entities.match">src.domain.entities.match</a>
- &#8226;   <a href="#src.domain.entities.person">src.domain.entities.person</a>
- &#8226;   <a href="#src.domain.entities.player">src.domain.entities.player</a>
- &#8226;   <a href="#src.domain.entities.stats_holder">src.domain.entities.stats_holder</a>
- &#8226;   <a href="#src.domain.entities.user">src.domain.entities.user</a>
- &#8226;   <a href="#src.domain.entities.warehouse_item">src.domain.entities.warehouse_item</a>
-
-  </div>
-
-</div>
-
-<div class="node">
-  <a name="src.domain.entities.coach"></a>
-  <a target="code" href="///C:/Users/danii/Desktop/hockey_club_system/src/domain/entities/coach.py" type="text/plain"><tt>src.domain.entities.coach</tt></a>
-<span class="moduletype">SourceModule</span>  <div class="import">
-imports:
-    <a href="#src.domain.entities">src.domain.entities</a>
- &#8226;   <a href="#src.domain.entities.person">src.domain.entities.person</a>
-
-  </div>
-  <div class="import">
-imported by:
-    <a href="#main.py">main.py</a>
- &#8226;   <a href="#src.domain.entities.hockey_club">src.domain.entities.hockey_club</a>
- &#8226;   <a href="#src.presentation.windows.admin_window">src.presentation.windows.admin_window</a>
- &#8226;   <a href="#src.presentation.windows.register_window">src.presentation.windows.register_window</a>
-
-  </div>
-
-</div>
-
-<div class="node">
-  <a name="src.domain.entities.hockey_club"></a>
-  <a target="code" href="///C:/Users/danii/Desktop/hockey_club_system/src/domain/entities/hockey_club.py" type="text/plain"><tt>src.domain.entities.hockey_club</tt></a>
-<span class="moduletype">SourceModule</span>  <div class="import">
-imports:
-    <a href="#src.domain.entities">src.domain.entities</a>
- &#8226;   <a href="#src.domain.entities.coach">src.domain.entities.coach</a>
- &#8226;   <a href="#src.domain.entities.issued_equipment">src.domain.entities.issued_equipment</a>
- &#8226;   <a href="#src.domain.entities.match">src.domain.entities.match</a>
- &#8226;   <a href="#src.domain.entities.player">src.domain.entities.player</a>
- &#8226;   <a href="#src.domain.entities.user">src.domain.entities.user</a>
- &#8226;   <a href="#src.domain.entities.warehouse_item">src.domain.entities.warehouse_item</a>
- &#8226;   <a href="#typing">typing</a>
-
-  </div>
-  <div class="import">
-imported by:
-    <a href="#main.py">main.py</a>
-
-  </div>
-
-</div>
-
-<div class="node">
-  <a name="src.domain.entities.issued_equipment"></a>
-  <a target="code" href="///C:/Users/danii/Desktop/hockey_club_system/src/domain/entities/issued_equipment.py" type="text/plain"><tt>src.domain.entities.issued_equipment</tt></a>
-<span class="moduletype">SourceModule</span>  <div class="import">
-imports:
-    <a href="#src.domain.entities">src.domain.entities</a>
-
-  </div>
-  <div class="import">
-imported by:
-    <a href="#main.py">main.py</a>
- &#8226;   <a href="#src.application.services.equipment_service">src.application.services.equipment_service</a>
- &#8226;   <a href="#src.domain.entities.hockey_club">src.domain.entities.hockey_club</a>
- &#8226;   <a href="#src.presentation.windows.admin_window">src.presentation.windows.admin_window</a>
- &#8226;   <a href="#src.presentation.windows.issue_equipment_window">src.presentation.windows.issue_equipment_window</a>
-
-  </div>
-
-</div>
-
-<div class="node">
-  <a name="src.domain.entities.match"></a>
-  <a target="code" href="///C:/Users/danii/Desktop/hockey_club_system/src/domain/entities/match.py" type="text/plain"><tt>src.domain.entities.match</tt></a>
-<span class="moduletype">SourceModule</span>  <div class="import">
-imports:
-    <a href="#src.domain.entities">src.domain.entities</a>
- &#8226;   <a href="#src.domain.entities.player">src.domain.entities.player</a>
- &#8226;   <a href="#typing">typing</a>
-
-  </div>
-  <div class="import">
-imported by:
-    <a href="#main.py">main.py</a>
- &#8226;   <a href="#src.domain.entities.hockey_club">src.domain.entities.hockey_club</a>
- &#8226;   <a href="#src.presentation.windows.admin_window">src.presentation.windows.admin_window</a>
-
-  </div>
-
-</div>
-
-<div class="node">
-  <a name="src.domain.entities.person"></a>
-  <a target="code" href="///C:/Users/danii/Desktop/hockey_club_system/src/domain/entities/person.py" type="text/plain"><tt>src.domain.entities.person</tt></a>
-<span class="moduletype">SourceModule</span>  <div class="import">
-imports:
-    <a href="#abc">abc</a>
- &#8226;   <a href="#src.domain.entities">src.domain.entities</a>
-
-  </div>
-  <div class="import">
-imported by:
-    <a href="#src.domain.entities.coach">src.domain.entities.coach</a>
- &#8226;   <a href="#src.domain.entities.player">src.domain.entities.player</a>
-
-  </div>
-
-</div>
-
-<div class="node">
-  <a name="src.domain.entities.player"></a>
-  <a target="code" href="///C:/Users/danii/Desktop/hockey_club_system/src/domain/entities/player.py" type="text/plain"><tt>src.domain.entities.player</tt></a>
-<span class="moduletype">SourceModule</span>  <div class="import">
-imports:
-    <a href="#src.domain.entities">src.domain.entities</a>
- &#8226;   <a href="#src.domain.entities.person">src.domain.entities.person</a>
- &#8226;   <a href="#src.domain.entities.stats_holder">src.domain.entities.stats_holder</a>
-
-  </div>
-  <div class="import">
-imported by:
-    <a href="#main.py">main.py</a>
- &#8226;   <a href="#src.application.services.player_service">src.application.services.player_service</a>
- &#8226;   <a href="#src.domain.entities.hockey_club">src.domain.entities.hockey_club</a>
- &#8226;   <a href="#src.domain.entities.match">src.domain.entities.match</a>
- &#8226;   <a href="#src.presentation.windows.admin_window">src.presentation.windows.admin_window</a>
-
-  </div>
-
-</div>
-
-<div class="node">
-  <a name="src.domain.entities.stats_holder"></a>
-  <a target="code" href="///C:/Users/danii/Desktop/hockey_club_system/src/domain/entities/stats_holder.py" type="text/plain"><tt>src.domain.entities.stats_holder</tt></a>
-<span class="moduletype">SourceModule</span>  <div class="import">
-imports:
-    <a href="#abc">abc</a>
- &#8226;   <a href="#src.domain.entities">src.domain.entities</a>
-
-  </div>
-  <div class="import">
-imported by:
-    <a href="#src.domain.entities.player">src.domain.entities.player</a>
-
-  </div>
-
-</div>
-
-<div class="node">
-  <a name="src.domain.entities.user"></a>
-  <a target="code" href="///C:/Users/danii/Desktop/hockey_club_system/src/domain/entities/user.py" type="text/plain"><tt>src.domain.entities.user</tt></a>
-<span class="moduletype">SourceModule</span>  <div class="import">
-imports:
-    <a href="#src.domain.entities">src.domain.entities</a>
-
-  </div>
-  <div class="import">
-imported by:
-    <a href="#main.py">main.py</a>
- &#8226;   <a href="#src.application.services.auth_service">src.application.services.auth_service</a>
- &#8226;   <a href="#src.domain.entities.hockey_club">src.domain.entities.hockey_club</a>
-
-  </div>
-
-</div>
-
-<div class="node">
-  <a name="src.domain.entities.warehouse_item"></a>
-  <a target="code" href="///C:/Users/danii/Desktop/hockey_club_system/src/domain/entities/warehouse_item.py" type="text/plain"><tt>src.domain.entities.warehouse_item</tt></a>
-<span class="moduletype">SourceModule</span>  <div class="import">
-imports:
-    <a href="#src.domain.entities">src.domain.entities</a>
-
-  </div>
-  <div class="import">
-imported by:
-    <a href="#main.py">main.py</a>
- &#8226;   <a href="#src.domain.entities.hockey_club">src.domain.entities.hockey_club</a>
-
-  </div>
-
-</div>
-
-<div class="node">
-  <a name="src.infrastructure"></a>
-  <a target="code" href="///C:/Users/danii/Desktop/hockey_club_system/src/infrastructure/__init__.py" type="text/plain"><tt>src.infrastructure</tt></a>
-<span class="moduletype">Package</span>  <div class="import">
-imports:
-    <a href="#src">src</a>
-
-  </div>
-  <div class="import">
-imported by:
-    <a href="#src.infrastructure.file_system">src.infrastructure.file_system</a>
-
-  </div>
-
-</div>
-
-<div class="node">
-  <a name="src.infrastructure.file_system"></a>
-  <a target="code" href="///C:/Users/danii/Desktop/hockey_club_system/src/infrastructure/file_system/__init__.py" type="text/plain"><tt>src.infrastructure.file_system</tt></a>
-<span class="moduletype">Package</span>  <div class="import">
-imports:
-    <a href="#src.infrastructure">src.infrastructure</a>
-
-  </div>
-  <div class="import">
-imported by:
-    <a href="#src.infrastructure.file_system.json_helper">src.infrastructure.file_system.json_helper</a>
-
-  </div>
-
-</div>
-
-<div class="node">
-  <a name="src.infrastructure.file_system.json_helper"></a>
-  <a target="code" href="///C:/Users/danii/Desktop/hockey_club_system/src/infrastructure/file_system/json_helper.py" type="text/plain"><tt>src.infrastructure.file_system.json_helper</tt></a>
-<span class="moduletype">SourceModule</span>  <div class="import">
-imports:
-    <a href="#json">json</a>
- &#8226;   <a href="#os">os</a>
- &#8226;   <a href="#src.infrastructure.file_system">src.infrastructure.file_system</a>
-
-  </div>
-  <div class="import">
-imported by:
-    <a href="#main.py">main.py</a>
-
-  </div>
-
-</div>
-
-<div class="node">
-  <a name="src.presentation"></a>
-  <a target="code" href="///C:/Users/danii/Desktop/hockey_club_system/src/presentation/__init__.py" type="text/plain"><tt>src.presentation</tt></a>
-<span class="moduletype">Package</span>  <div class="import">
-imports:
-    <a href="#src">src</a>
-
-  </div>
-  <div class="import">
-imported by:
-    <a href="#src.presentation.windows">src.presentation.windows</a>
-
-  </div>
-
-</div>
-
-<div class="node">
-  <a name="src.presentation.windows"></a>
-  <a target="code" href="///C:/Users/danii/Desktop/hockey_club_system/src/presentation/windows/__init__.py" type="text/plain"><tt>src.presentation.windows</tt></a>
-<span class="moduletype">Package</span>  <div class="import">
-imports:
-    <a href="#src.presentation">src.presentation</a>
-
-  </div>
-  <div class="import">
-imported by:
-    <a href="#src.presentation.windows.add_coach_window">src.presentation.windows.add_coach_window</a>
- &#8226;   <a href="#src.presentation.windows.add_match_window">src.presentation.windows.add_match_window</a>
- &#8226;   <a href="#src.presentation.windows.add_player_window">src.presentation.windows.add_player_window</a>
- &#8226;   <a href="#src.presentation.windows.admin_window">src.presentation.windows.admin_window</a>
- &#8226;   <a href="#src.presentation.windows.issue_equipment_window">src.presentation.windows.issue_equipment_window</a>
- &#8226;   <a href="#src.presentation.windows.login_window">src.presentation.windows.login_window</a>
- &#8226;   <a href="#src.presentation.windows.player_details_window">src.presentation.windows.player_details_window</a>
- &#8226;   <a href="#src.presentation.windows.register_window">src.presentation.windows.register_window</a>
- &#8226;   <a href="#src.presentation.windows.return_equipment_window">src.presentation.windows.return_equipment_window</a>
- &#8226;   <a href="#src.presentation.windows.user_window">src.presentation.windows.user_window</a>
-
-  </div>
-
-</div>
-
-<div class="node">
-  <a name="src.presentation.windows.add_coach_window"></a>
-  <a target="code" href="///C:/Users/danii/Desktop/hockey_club_system/src/presentation/windows/add_coach_window.py" type="text/plain"><tt>src.presentation.windows.add_coach_window</tt></a>
-<span class="moduletype">SourceModule</span>  <div class="import">
-imports:
-    <a href="#src.presentation.windows">src.presentation.windows</a>
- &#8226;   <a href="#tkinter">tkinter</a>
- &#8226;   <a href="#tkinter.messagebox">tkinter.messagebox</a>
-
-  </div>
-  <div class="import">
-imported by:
-    <a href="#src.presentation.windows.admin_window">src.presentation.windows.admin_window</a>
-
-  </div>
-
-</div>
-
-<div class="node">
-  <a name="src.presentation.windows.add_match_window"></a>
-  <a target="code" href="///C:/Users/danii/Desktop/hockey_club_system/src/presentation/windows/add_match_window.py" type="text/plain"><tt>src.presentation.windows.add_match_window</tt></a>
-<span class="moduletype">SourceModule</span>  <div class="import">
-imports:
-    <a href="#src.presentation.windows">src.presentation.windows</a>
- &#8226;   <a href="#tkinter">tkinter</a>
- &#8226;   <a href="#tkinter.messagebox">tkinter.messagebox</a>
-
-  </div>
-  <div class="import">
-imported by:
-    <a href="#src.presentation.windows.admin_window">src.presentation.windows.admin_window</a>
-
-  </div>
-
-</div>
-
-<div class="node">
-  <a name="src.presentation.windows.add_player_window"></a>
-  <a target="code" href="///C:/Users/danii/Desktop/hockey_club_system/src/presentation/windows/add_player_window.py" type="text/plain"><tt>src.presentation.windows.add_player_window</tt></a>
-<span class="moduletype">SourceModule</span>  <div class="import">
-imports:
-    <a href="#src.presentation.windows">src.presentation.windows</a>
- &#8226;   <a href="#tkinter">tkinter</a>
- &#8226;   <a href="#tkinter.messagebox">tkinter.messagebox</a>
- &#8226;   <a href="#tkinter.ttk">tkinter.ttk</a>
-
-  </div>
-  <div class="import">
-imported by:
-    <a href="#src.presentation.windows.admin_window">src.presentation.windows.admin_window</a>
-
-  </div>
-
-</div>
-
-<div class="node">
-  <a name="src.presentation.windows.admin_window"></a>
-  <a target="code" href="///C:/Users/danii/Desktop/hockey_club_system/src/presentation/windows/admin_window.py" type="text/plain"><tt>src.presentation.windows.admin_window</tt></a>
-<span class="moduletype">SourceModule</span>  <div class="import">
-imports:
-    <a href="#datetime">datetime</a>
- &#8226;   <a href="#src.domain.entities.coach">src.domain.entities.coach</a>
- &#8226;   <a href="#src.domain.entities.issued_equipment">src.domain.entities.issued_equipment</a>
- &#8226;   <a href="#src.domain.entities.match">src.domain.entities.match</a>
- &#8226;   <a href="#src.domain.entities.player">src.domain.entities.player</a>
- &#8226;   <a href="#src.presentation.windows">src.presentation.windows</a>
- &#8226;   <a href="#src.presentation.windows.add_coach_window">src.presentation.windows.add_coach_window</a>
- &#8226;   <a href="#src.presentation.windows.add_match_window">src.presentation.windows.add_match_window</a>
- &#8226;   <a href="#src.presentation.windows.add_player_window">src.presentation.windows.add_player_window</a>
- &#8226;   <a href="#src.presentation.windows.issue_equipment_window">src.presentation.windows.issue_equipment_window</a>
- &#8226;   <a href="#src.presentation.windows.player_details_window">src.presentation.windows.player_details_window</a>
- &#8226;   <a href="#src.presentation.windows.return_equipment_window">src.presentation.windows.return_equipment_window</a>
- &#8226;   <a href="#src.utils.resource_helper">src.utils.resource_helper</a>
- &#8226;   <a href="#tkinter">tkinter</a>
- &#8226;   <a href="#tkinter.messagebox">tkinter.messagebox</a>
- &#8226;   <a href="#tkinter.ttk">tkinter.ttk</a>
-
-  </div>
-  <div class="import">
-imported by:
-    <a href="#main.py">main.py</a>
-
-  </div>
-
-</div>
-
-<div class="node">
-  <a name="src.presentation.windows.issue_equipment_window"></a>
-  <a target="code" href="///C:/Users/danii/Desktop/hockey_club_system/src/presentation/windows/issue_equipment_window.py" type="text/plain"><tt>src.presentation.windows.issue_equipment_window</tt></a>
-<span class="moduletype">SourceModule</span>  <div class="import">
-imports:
-    <a href="#datetime">datetime</a>
- &#8226;   <a href="#src.domain.entities.issued_equipment">src.domain.entities.issued_equipment</a>
- &#8226;   <a href="#src.presentation.windows">src.presentation.windows</a>
- &#8226;   <a href="#tkinter">tkinter</a>
- &#8226;   <a href="#tkinter.messagebox">tkinter.messagebox</a>
- &#8226;   <a href="#tkinter.ttk">tkinter.ttk</a>
-
-  </div>
-  <div class="import">
-imported by:
-    <a href="#src.presentation.windows.admin_window">src.presentation.windows.admin_window</a>
-
-  </div>
-
-</div>
-
-<div class="node">
-  <a name="src.presentation.windows.login_window"></a>
-  <a target="code" href="///C:/Users/danii/Desktop/hockey_club_system/src/presentation/windows/login_window.py" type="text/plain"><tt>src.presentation.windows.login_window</tt></a>
-<span class="moduletype">SourceModule</span>  <div class="import">
-imports:
-    <a href="#src.presentation.windows">src.presentation.windows</a>
- &#8226;   <a href="#src.presentation.windows.register_window">src.presentation.windows.register_window</a>
- &#8226;   <a href="#src.utils.resource_helper">src.utils.resource_helper</a>
- &#8226;   <a href="#sys">sys</a>
- &#8226;   <a href="#tkinter">tkinter</a>
- &#8226;   <a href="#tkinter.messagebox">tkinter.messagebox</a>
-
-  </div>
-  <div class="import">
-imported by:
-    <a href="#main.py">main.py</a>
-
-  </div>
-
-</div>
-
-<div class="node">
-  <a name="src.presentation.windows.player_details_window"></a>
-  <a target="code" href="///C:/Users/danii/Desktop/hockey_club_system/src/presentation/windows/player_details_window.py" type="text/plain"><tt>src.presentation.windows.player_details_window</tt></a>
-<span class="moduletype">SourceModule</span>  <div class="import">
-imports:
-    <a href="#src.presentation.windows">src.presentation.windows</a>
- &#8226;   <a href="#tkinter">tkinter</a>
- &#8226;   <a href="#tkinter.messagebox">tkinter.messagebox</a>
-
-  </div>
-  <div class="import">
-imported by:
-    <a href="#src.presentation.windows.admin_window">src.presentation.windows.admin_window</a>
-
-  </div>
-
-</div>
-
-<div class="node">
-  <a name="src.presentation.windows.register_window"></a>
-  <a target="code" href="///C:/Users/danii/Desktop/hockey_club_system/src/presentation/windows/register_window.py" type="text/plain"><tt>src.presentation.windows.register_window</tt></a>
-<span class="moduletype">SourceModule</span>  <div class="import">
-imports:
-    <a href="#random">random</a>
- &#8226;   <a href="#src.domain.entities.coach">src.domain.entities.coach</a>
- &#8226;   <a href="#src.presentation.windows">src.presentation.windows</a>
- &#8226;   <a href="#sys">sys</a>
- &#8226;   <a href="#tkinter">tkinter</a>
- &#8226;   <a href="#tkinter.messagebox">tkinter.messagebox</a>
-
-  </div>
-  <div class="import">
-imported by:
-    <a href="#src.presentation.windows.login_window">src.presentation.windows.login_window</a>
-
-  </div>
-
-</div>
-
-<div class="node">
-  <a name="src.presentation.windows.return_equipment_window"></a>
-  <a target="code" href="///C:/Users/danii/Desktop/hockey_club_system/src/presentation/windows/return_equipment_window.py" type="text/plain"><tt>src.presentation.windows.return_equipment_window</tt></a>
-<span class="moduletype">SourceModule</span>  <div class="import">
-imports:
-    <a href="#src.presentation.windows">src.presentation.windows</a>
- &#8226;   <a href="#tkinter">tkinter</a>
- &#8226;   <a href="#tkinter.messagebox">tkinter.messagebox</a>
-
-  </div>
-  <div class="import">
-imported by:
-    <a href="#src.presentation.windows.admin_window">src.presentation.windows.admin_window</a>
-
-  </div>
-
-</div>
-
-<div class="node">
-  <a name="src.presentation.windows.user_window"></a>
-  <a target="code" href="///C:/Users/danii/Desktop/hockey_club_system/src/presentation/windows/user_window.py" type="text/plain"><tt>src.presentation.windows.user_window</tt></a>
-<span class="moduletype">SourceModule</span>  <div class="import">
-imports:
-    <a href="#os">os</a>
- &#8226;   <a href="#src.presentation.windows">src.presentation.windows</a>
- &#8226;   <a href="#tkinter">tkinter</a>
- &#8226;   <a href="#tkinter.filedialog">tkinter.filedialog</a>
- &#8226;   <a href="#tkinter.messagebox">tkinter.messagebox</a>
- &#8226;   <a href="#tkinter.ttk">tkinter.ttk</a>
-
-  </div>
-  <div class="import">
-imported by:
-    <a href="#main.py">main.py</a>
-
-  </div>
-
-</div>
-
-<div class="node">
-  <a name="src.utils"></a>
-  <a target="code" href="-" type="text/plain"><tt>src.utils</tt></a>
-<span class="moduletype">NamespacePackage</span>  <div class="import">
-imports:
-    <a href="#src">src</a>
-
-  </div>
-  <div class="import">
-imported by:
-    <a href="#src.utils.resource_helper">src.utils.resource_helper</a>
-
-  </div>
-
-</div>
-
-<div class="node">
-  <a name="src.utils.resource_helper"></a>
-  <a target="code" href="///C:/Users/danii/Desktop/hockey_club_system/src/utils/resource_helper.py" type="text/plain"><tt>src.utils.resource_helper</tt></a>
-<span class="moduletype">SourceModule</span>  <div class="import">
-imports:
-    <a href="#os">os</a>
- &#8226;   <a href="#src.utils">src.utils</a>
- &#8226;   <a href="#sys">sys</a>
-
-  </div>
-  <div class="import">
-imported by:
-    <a href="#main.py">main.py</a>
- &#8226;   <a href="#src.presentation.windows.admin_window">src.presentation.windows.admin_window</a>
- &#8226;   <a href="#src.presentation.windows.login_window">src.presentation.windows.login_window</a>
-
-  </div>
-
-</div>
-
-<div class="node">
   <a name="sre_compile"></a>
   <a target="code" href="///C:/Users/danii/AppData/Local/Programs/Python/Python314/Lib/sre_compile.py" type="text/plain"><tt>sre_compile</tt></a>
 <span class="moduletype">SourceModule</span>  <div class="import">
@@ -8126,6 +8131,8 @@ imported by:
  &#8226;   <a href="#pickle">pickle</a>
  &#8226;   <a href="#posixpath">posixpath</a>
  &#8226;   <a href="#pprint">pprint</a>
+ &#8226;   <a href="#presentation.windows.login_window">presentation.windows.login_window</a>
+ &#8226;   <a href="#presentation.windows.register_window">presentation.windows.register_window</a>
  &#8226;   <a href="#py_compile">py_compile</a>
  &#8226;   <a href="#pyi_rth__tkinter.py">pyi_rth__tkinter.py</a>
  &#8226;   <a href="#pyi_rth_inspect.py">pyi_rth_inspect.py</a>
@@ -8135,9 +8142,6 @@ imported by:
  &#8226;   <a href="#selectors">selectors</a>
  &#8226;   <a href="#shutil">shutil</a>
  &#8226;   <a href="#socket">socket</a>
- &#8226;   <a href="#src.presentation.windows.login_window">src.presentation.windows.login_window</a>
- &#8226;   <a href="#src.presentation.windows.register_window">src.presentation.windows.register_window</a>
- &#8226;   <a href="#src.utils.resource_helper">src.utils.resource_helper</a>
  &#8226;   <a href="#ssl">ssl</a>
  &#8226;   <a href="#statistics">statistics</a>
  &#8226;   <a href="#subprocess">subprocess</a>
@@ -8150,6 +8154,7 @@ imported by:
  &#8226;   <a href="#types">types</a>
  &#8226;   <a href="#typing">typing</a>
  &#8226;   <a href="#urllib.request">urllib.request</a>
+ &#8226;   <a href="#utils.resource_helper">utils.resource_helper</a>
  &#8226;   <a href="#warnings">warnings</a>
  &#8226;   <a href="#weakref">weakref</a>
  &#8226;   <a href="#zipfile">zipfile</a>
@@ -8328,16 +8333,16 @@ imports:
   <div class="import">
 imported by:
     <a href="#main.py">main.py</a>
- &#8226;   <a href="#src.presentation.windows.add_coach_window">src.presentation.windows.add_coach_window</a>
- &#8226;   <a href="#src.presentation.windows.add_match_window">src.presentation.windows.add_match_window</a>
- &#8226;   <a href="#src.presentation.windows.add_player_window">src.presentation.windows.add_player_window</a>
- &#8226;   <a href="#src.presentation.windows.admin_window">src.presentation.windows.admin_window</a>
- &#8226;   <a href="#src.presentation.windows.issue_equipment_window">src.presentation.windows.issue_equipment_window</a>
- &#8226;   <a href="#src.presentation.windows.login_window">src.presentation.windows.login_window</a>
- &#8226;   <a href="#src.presentation.windows.player_details_window">src.presentation.windows.player_details_window</a>
- &#8226;   <a href="#src.presentation.windows.register_window">src.presentation.windows.register_window</a>
- &#8226;   <a href="#src.presentation.windows.return_equipment_window">src.presentation.windows.return_equipment_window</a>
- &#8226;   <a href="#src.presentation.windows.user_window">src.presentation.windows.user_window</a>
+ &#8226;   <a href="#presentation.windows.add_coach_window">presentation.windows.add_coach_window</a>
+ &#8226;   <a href="#presentation.windows.add_match_window">presentation.windows.add_match_window</a>
+ &#8226;   <a href="#presentation.windows.add_player_window">presentation.windows.add_player_window</a>
+ &#8226;   <a href="#presentation.windows.admin_window">presentation.windows.admin_window</a>
+ &#8226;   <a href="#presentation.windows.issue_equipment_window">presentation.windows.issue_equipment_window</a>
+ &#8226;   <a href="#presentation.windows.login_window">presentation.windows.login_window</a>
+ &#8226;   <a href="#presentation.windows.player_details_window">presentation.windows.player_details_window</a>
+ &#8226;   <a href="#presentation.windows.register_window">presentation.windows.register_window</a>
+ &#8226;   <a href="#presentation.windows.return_equipment_window">presentation.windows.return_equipment_window</a>
+ &#8226;   <a href="#presentation.windows.user_window">presentation.windows.user_window</a>
  &#8226;   <a href="#tkinter.commondialog">tkinter.commondialog</a>
  &#8226;   <a href="#tkinter.constants">tkinter.constants</a>
  &#8226;   <a href="#tkinter.dialog">tkinter.dialog</a>
@@ -8415,7 +8420,7 @@ imports:
   </div>
   <div class="import">
 imported by:
-    <a href="#src.presentation.windows.user_window">src.presentation.windows.user_window</a>
+    <a href="#presentation.windows.user_window">presentation.windows.user_window</a>
  &#8226;   <a href="#tkinter">tkinter</a>
 
   </div>
@@ -8434,16 +8439,16 @@ imports:
   <div class="import">
 imported by:
     <a href="#main.py">main.py</a>
- &#8226;   <a href="#src.presentation.windows.add_coach_window">src.presentation.windows.add_coach_window</a>
- &#8226;   <a href="#src.presentation.windows.add_match_window">src.presentation.windows.add_match_window</a>
- &#8226;   <a href="#src.presentation.windows.add_player_window">src.presentation.windows.add_player_window</a>
- &#8226;   <a href="#src.presentation.windows.admin_window">src.presentation.windows.admin_window</a>
- &#8226;   <a href="#src.presentation.windows.issue_equipment_window">src.presentation.windows.issue_equipment_window</a>
- &#8226;   <a href="#src.presentation.windows.login_window">src.presentation.windows.login_window</a>
- &#8226;   <a href="#src.presentation.windows.player_details_window">src.presentation.windows.player_details_window</a>
- &#8226;   <a href="#src.presentation.windows.register_window">src.presentation.windows.register_window</a>
- &#8226;   <a href="#src.presentation.windows.return_equipment_window">src.presentation.windows.return_equipment_window</a>
- &#8226;   <a href="#src.presentation.windows.user_window">src.presentation.windows.user_window</a>
+ &#8226;   <a href="#presentation.windows.add_coach_window">presentation.windows.add_coach_window</a>
+ &#8226;   <a href="#presentation.windows.add_match_window">presentation.windows.add_match_window</a>
+ &#8226;   <a href="#presentation.windows.add_player_window">presentation.windows.add_player_window</a>
+ &#8226;   <a href="#presentation.windows.admin_window">presentation.windows.admin_window</a>
+ &#8226;   <a href="#presentation.windows.issue_equipment_window">presentation.windows.issue_equipment_window</a>
+ &#8226;   <a href="#presentation.windows.login_window">presentation.windows.login_window</a>
+ &#8226;   <a href="#presentation.windows.player_details_window">presentation.windows.player_details_window</a>
+ &#8226;   <a href="#presentation.windows.register_window">presentation.windows.register_window</a>
+ &#8226;   <a href="#presentation.windows.return_equipment_window">presentation.windows.return_equipment_window</a>
+ &#8226;   <a href="#presentation.windows.user_window">presentation.windows.user_window</a>
  &#8226;   <a href="#tkinter">tkinter</a>
  &#8226;   <a href="#tkinter.simpledialog">tkinter.simpledialog</a>
 
@@ -8478,10 +8483,10 @@ imports:
   </div>
   <div class="import">
 imported by:
-    <a href="#src.presentation.windows.add_player_window">src.presentation.windows.add_player_window</a>
- &#8226;   <a href="#src.presentation.windows.admin_window">src.presentation.windows.admin_window</a>
- &#8226;   <a href="#src.presentation.windows.issue_equipment_window">src.presentation.windows.issue_equipment_window</a>
- &#8226;   <a href="#src.presentation.windows.user_window">src.presentation.windows.user_window</a>
+    <a href="#presentation.windows.add_player_window">presentation.windows.add_player_window</a>
+ &#8226;   <a href="#presentation.windows.admin_window">presentation.windows.admin_window</a>
+ &#8226;   <a href="#presentation.windows.issue_equipment_window">presentation.windows.issue_equipment_window</a>
+ &#8226;   <a href="#presentation.windows.user_window">presentation.windows.user_window</a>
  &#8226;   <a href="#tkinter">tkinter</a>
 
   </div>
@@ -8659,13 +8664,13 @@ imported by:
  &#8226;   <a href="#annotationlib">annotationlib</a>
  &#8226;   <a href="#copyreg">copyreg</a>
  &#8226;   <a href="#dataclasses">dataclasses</a>
+ &#8226;   <a href="#domain.entities.hockey_club">domain.entities.hockey_club</a>
+ &#8226;   <a href="#domain.entities.match">domain.entities.match</a>
  &#8226;   <a href="#functools">functools</a>
  &#8226;   <a href="#importlib.metadata">importlib.metadata</a>
  &#8226;   <a href="#importlib.metadata._meta">importlib.metadata._meta</a>
  &#8226;   <a href="#importlib.resources._common">importlib.resources._common</a>
  &#8226;   <a href="#importlib.resources.abc">importlib.resources.abc</a>
- &#8226;   <a href="#src.domain.entities.hockey_club">src.domain.entities.hockey_club</a>
- &#8226;   <a href="#src.domain.entities.match">src.domain.entities.match</a>
 
   </div>
 
@@ -8805,6 +8810,37 @@ imports:
 imported by:
     <a href="#urllib.error">urllib.error</a>
  &#8226;   <a href="#urllib.request">urllib.request</a>
+
+  </div>
+
+</div>
+
+<div class="node">
+  <a name="utils"></a>
+  <a target="code" href="-" type="text/plain"><tt>utils</tt></a>
+<span class="moduletype">NamespacePackage</span>  <div class="import">
+imported by:
+    <a href="#utils.resource_helper">utils.resource_helper</a>
+
+  </div>
+
+</div>
+
+<div class="node">
+  <a name="utils.resource_helper"></a>
+  <a target="code" href="///C:/Users/danii/Desktop/hockey_club_system/src/utils/resource_helper.py" type="text/plain"><tt>utils.resource_helper</tt></a>
+<span class="moduletype">SourceModule</span>  <div class="import">
+imports:
+    <a href="#os">os</a>
+ &#8226;   <a href="#sys">sys</a>
+ &#8226;   <a href="#utils">utils</a>
+
+  </div>
+  <div class="import">
+imported by:
+    <a href="#main.py">main.py</a>
+ &#8226;   <a href="#presentation.windows.admin_window">presentation.windows.admin_window</a>
+ &#8226;   <a href="#presentation.windows.login_window">presentation.windows.login_window</a>
 
   </div>
 

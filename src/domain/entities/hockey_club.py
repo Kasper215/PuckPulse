@@ -1,10 +1,10 @@
 from typing import List
-from src.domain.entities.player import Player
-from src.domain.entities.coach import Coach
-from src.domain.entities.match import Match
-from src.domain.entities.issued_equipment import IssuedEquipment
-from src.domain.entities.user import User
-from src.domain.entities.warehouse_item import WarehouseItem
+from domain.entities.player import Player
+from domain.entities.coach import Coach
+from domain.entities.match import Match
+from domain.entities.issued_equipment import IssuedEquipment
+from domain.entities.user import User
+from domain.entities.warehouse_item import WarehouseItem
 
 class HockeyClub:
     def __init__(self):

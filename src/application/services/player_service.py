@@ -1,5 +1,5 @@
-from src.domain.entities.player import Player
-from src.domain.interfaces.iclub_service import IClubService
+from domain.entities.player import Player
+from domain.interfaces.iclub_service import IClubService
 
 class PlayerService(IClubService):
     def __init__(self, logger):

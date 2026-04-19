@@ -1,5 +1,5 @@
-from src.infrastructure.file_system.json_helper import JsonHelper
-from src.domain.entities.player import Player
+from infrastructure.file_system.json_helper import JsonHelper
+from domain.entities.player import Player
 
 class JsonPlayerRepository:
     def __init__(self, file_path):

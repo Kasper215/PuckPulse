@@ -1,7 +1,7 @@
 from typing import List
-from src.domain.entities.club_entity import ClubEntity
-from src.domain.entities.player import Player
-from src.domain.entities.coach import Coach
+from domain.entities.club_entity import ClubEntity
+from domain.entities.player import Player
+from domain.entities.coach import Coach
 
 class Team(ClubEntity):
     def __init__(self, club_id: str, name: str, head_coach: Coach = None):

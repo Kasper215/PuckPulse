@@ -1,5 +1,5 @@
-from src.domain.entities.user import User
-from src.domain.interfaces.iauth_service import IAuthService
+from domain.entities.user import User
+from domain.interfaces.iauth_service import IAuthService
 
 class AuthService(IAuthService):
     def __init__(self, logger, json_helper):
