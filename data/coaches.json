@@ -9,10 +9,194 @@
     },
     {
         "id": "c2",
-        "full_name": "Дмитриев Дмитрий",
+        "full_name": "Соколов Михаил",
+        "age": 47,
+        "qualification": "Высшая категория",
+        "experience_years": 18,
+        "phone": "+7 953 325 87 61"
+    },
+    {
+        "id": "c3",
+        "full_name": "Макаров Дмитрий",
+        "age": 47,
+        "qualification": "Вторая категория",
+        "experience_years": 29,
+        "phone": "+7 971 606 87 83"
+    },
+    {
+        "id": "c4",
+        "full_name": "Орлов Николай",
+        "age": 57,
+        "qualification": "Вторая категория",
+        "experience_years": 13,
+        "phone": "+7 963 317 96 76"
+    },
+    {
+        "id": "c5",
+        "full_name": "Андреев Алексей",
+        "age": 61,
+        "qualification": "Высшая категория",
+        "experience_years": 18,
+        "phone": "+7 928 345 66 40"
+    },
+    {
+        "id": "c6",
+        "full_name": "Орлов Дмитрий",
+        "age": 45,
+        "qualification": "Высшая категория",
+        "experience_years": 27,
+        "phone": "+7 932 229 67 59"
+    },
+    {
+        "id": "c7",
+        "full_name": "Лебедев Антон",
+        "age": 41,
+        "qualification": "Заслуженный тренер",
+        "experience_years": 7,
+        "phone": "+7 943 210 55 28"
+    },
+    {
+        "id": "c8",
+        "full_name": "Соколов Иван",
+        "age": 60,
+        "qualification": "Заслуженный тренер",
+        "experience_years": 16,
+        "phone": "+7 973 780 24 42"
+    },
+    {
+        "id": "c9",
+        "full_name": "Павлов Владимир",
+        "age": 58,
+        "qualification": "Высшая категория",
+        "experience_years": 29,
+        "phone": "+7 929 714 70 97"
+    },
+    {
+        "id": "c10",
+        "full_name": "Козлов Максим",
+        "age": 50,
+        "qualification": "Вторая категория",
+        "experience_years": 7,
+        "phone": "+7 973 171 93 87"
+    },
+    {
+        "id": "c11",
+        "full_name": "Морозов Денис",
+        "age": 60,
+        "qualification": "Первая категория",
+        "experience_years": 16,
+        "phone": "+7 959 902 98 50"
+    },
+    {
+        "id": "c12",
+        "full_name": "Алексеев Максим",
         "age": 38,
         "qualification": "Первая категория",
-        "experience_years": 8,
-        "phone": "+7 911 222 33 44"
+        "experience_years": 20,
+        "phone": "+7 989 168 54 62"
+    },
+    {
+        "id": "c13",
+        "full_name": "Козлов Валерий",
+        "age": 51,
+        "qualification": "Заслуженный тренер",
+        "experience_years": 28,
+        "phone": "+7 990 953 51 98"
+    },
+    {
+        "id": "c14",
+        "full_name": "Егоров Роман",
+        "age": 59,
+        "qualification": "Вторая категория",
+        "experience_years": 29,
+        "phone": "+7 968 204 80 38"
+    },
+    {
+        "id": "c15",
+        "full_name": "Николаев Артем",
+        "age": 51,
+        "qualification": "Высшая категория",
+        "experience_years": 20,
+        "phone": "+7 911 646 48 71"
+    },
+    {
+        "id": "c16",
+        "full_name": "Козлов Виктор",
+        "age": 36,
+        "qualification": "Высшая категория",
+        "experience_years": 32,
+        "phone": "+7 943 531 83 27"
+    },
+    {
+        "id": "c17",
+        "full_name": "Лебедев Антон",
+        "age": 45,
+        "qualification": "Вторая категория",
+        "experience_years": 25,
+        "phone": "+7 913 444 80 33"
+    },
+    {
+        "id": "c18",
+        "full_name": "Васильев Сергей",
+        "age": 50,
+        "qualification": "Вторая категория",
+        "experience_years": 34,
+        "phone": "+7 959 301 33 27"
+    },
+    {
+        "id": "c19",
+        "full_name": "Иванов Владимир",
+        "age": 44,
+        "qualification": "Первая категория",
+        "experience_years": 10,
+        "phone": "+7 981 702 43 95"
+    },
+    {
+        "id": "c20",
+        "full_name": "Васильев Павел",
+        "age": 53,
+        "qualification": "Заслуженный тренер",
+        "experience_years": 22,
+        "phone": "+7 999 380 45 50"
+    },
+    {
+        "id": "c21",
+        "full_name": "Васильев Владимир",
+        "age": 48,
+        "qualification": "Высшая категория",
+        "experience_years": 27,
+        "phone": "+7 973 571 30 33"
+    },
+    {
+        "id": "c22",
+        "full_name": "Волков Егор",
+        "age": 39,
+        "qualification": "Высшая категория",
+        "experience_years": 9,
+        "phone": "+7 928 719 73 63"
+    },
+    {
+        "id": "c23",
+        "full_name": "Макаров Роман",
+        "age": 51,
+        "qualification": "Первая категория",
+        "experience_years": 23,
+        "phone": "+7 926 802 12 62"
+    },
+    {
+        "id": "c24",
+        "full_name": "Николаев Валерий",
+        "age": 44,
+        "qualification": "Вторая категория",
+        "experience_years": 15,
+        "phone": "+7 946 680 96 73"
+    },
+    {
+        "id": "c25",
+        "full_name": "Никитин Максим",
+        "age": 53,
+        "qualification": "Первая категория",
+        "experience_years": 16,
+        "phone": "+7 964 363 85 78"
     }
 ]

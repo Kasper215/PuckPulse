@@ -1,18 +1,114 @@
 [
     {
         "name": "Коньки Bauer",
-        "quantity": 10
+        "quantity": 9
     },
     {
         "name": "Клюшка Warrior",
-        "quantity": 19
+        "quantity": 47
     },
     {
         "name": "Шлем CCM",
-        "quantity": 5
+        "quantity": 31
     },
     {
         "name": "Нагрудник",
-        "quantity": 13
+        "quantity": 40
+    },
+    {
+        "name": "Щитки",
+        "quantity": 40
+    },
+    {
+        "name": "Перчатки",
+        "quantity": 9
+    },
+    {
+        "name": "Шорты хоккейные",
+        "quantity": 16
+    },
+    {
+        "name": "Джерси",
+        "quantity": 14
+    },
+    {
+        "name": "Гамаши",
+        "quantity": 21
+    },
+    {
+        "name": "Шайба",
+        "quantity": 34
+    },
+    {
+        "name": "Лента для клюшки",
+        "quantity": 6
+    },
+    {
+        "name": "Чехлы для лезвий",
+        "quantity": 47
+    },
+    {
+        "name": "Баул",
+        "quantity": 25
+    },
+    {
+        "name": "Бутылка для воды",
+        "quantity": 9
+    },
+    {
+        "name": "Визор",
+        "quantity": 41
+    },
+    {
+        "name": "Капа",
+        "quantity": 41
+    },
+    {
+        "name": "Защита шеи",
+        "quantity": 17
+    },
+    {
+        "name": "Защита паха",
+        "quantity": 8
+    },
+    {
+        "name": "Клюшка Bauer",
+        "quantity": 26
+    },
+    {
+        "name": "Коньки CCM",
+        "quantity": 38
+    },
+    {
+        "name": "Клюшка Easton",
+        "quantity": 47
+    },
+    {
+        "name": "Свитер тренировочный",
+        "quantity": 43
+    },
+    {
+        "name": "Носки хоккейные",
+        "quantity": 41
+    },
+    {
+        "name": "Подвеска для формы",
+        "quantity": 35
+    },
+    {
+        "name": "Конус тренировочный",
+        "quantity": 42
+    },
+    {
+        "name": "Термобелье",
+        "quantity": 15
+    },
+    {
+        "name": "Чехол для шлема",
+        "quantity": 10
+    },
+    {
+        "name": "Мазь для клюшки",
+        "quantity": 30
     }
 ]
