@@ -1,0 +1,12 @@
+CREATE DATABASE IF NOT EXISTS puckpulse CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+USE puckpulse;
+
+CREATE TABLE users (username VARCHAR(80) PRIMARY KEY, password_hash VARCHAR(255) NOT NULL, role VARCHAR(20) NOT NULL);
+CREATE TABLE players (player_id VARCHAR(64) PRIMARY KEY, full_name VARCHAR(160) NOT NULL, age INT NOT NULL, position VARCHAR(40) NOT NULL, number INT NOT NULL, goals INT NOT NULL DEFAULT 0, assists INT NOT NULL DEFAULT 0, penalty_minutes INT NOT NULL DEFAULT 0, is_disqualified BOOLEAN NOT NULL DEFAULT FALSE, INDEX ix_players_full_name (full_name), CHECK (age >= 0), CHECK (number >= 0));
+CREATE TABLE coaches (coach_id VARCHAR(64) PRIMARY KEY, full_name VARCHAR(160) NOT NULL, age INT NOT NULL, qualification VARCHAR(120) NOT NULL, experience_years INT NOT NULL, phone VARCHAR(40) NOT NULL, INDEX ix_coaches_full_name (full_name));
+CREATE TABLE teams (team_id VARCHAR(64) PRIMARY KEY, name VARCHAR(120) NOT NULL UNIQUE, head_coach_id VARCHAR(64) NULL, FOREIGN KEY (head_coach_id) REFERENCES coaches(coach_id) ON DELETE SET NULL);
+CREATE TABLE team_players (team_id VARCHAR(64) NOT NULL, player_id VARCHAR(64) NOT NULL, PRIMARY KEY (team_id, player_id), FOREIGN KEY (team_id) REFERENCES teams(team_id) ON DELETE CASCADE, FOREIGN KEY (player_id) REFERENCES players(player_id) ON DELETE CASCADE);
+CREATE TABLE matches (match_id VARCHAR(64) PRIMARY KEY, `date` DATE NOT NULL, home_team_id VARCHAR(64) NOT NULL, away_team_id VARCHAR(64) NOT NULL, home_score INT NOT NULL, away_score INT NOT NULL, location VARCHAR(120) NOT NULL DEFAULT '', INDEX ix_matches_date (`date`), FOREIGN KEY (home_team_id) REFERENCES teams(team_id), FOREIGN KEY (away_team_id) REFERENCES teams(team_id), CHECK (home_team_id <> away_team_id));
+CREATE TABLE match_participants (match_id VARCHAR(64) NOT NULL, player_id VARCHAR(64) NOT NULL, PRIMARY KEY (match_id, player_id), FOREIGN KEY (match_id) REFERENCES matches(match_id) ON DELETE CASCADE, FOREIGN KEY (player_id) REFERENCES players(player_id) ON DELETE CASCADE);
+CREATE TABLE warehouse_items (item_id INT AUTO_INCREMENT PRIMARY KEY, name VARCHAR(160) NOT NULL UNIQUE, quantity INT NOT NULL CHECK (quantity >= 0));
+CREATE TABLE equipment_issues (issue_id INT AUTO_INCREMENT PRIMARY KEY, item_id INT NOT NULL, player_id VARCHAR(64) NOT NULL, issue_date DATETIME NOT NULL, returned_at DATETIME NULL, FOREIGN KEY (item_id) REFERENCES warehouse_items(item_id), FOREIGN KEY (player_id) REFERENCES players(player_id));

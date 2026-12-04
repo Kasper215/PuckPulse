@@ -1,0 +1,21 @@
+services:
+  mysql:
+    image: mysql:8.4
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:3307:3306"
+    environment:
+      MYSQL_DATABASE: puckpulse
+      MYSQL_USER: puckpulse
+      MYSQL_PASSWORD: ${PUCKPULSE_MYSQL_PASSWORD:?Set a local database password}
+      MYSQL_ROOT_PASSWORD: ${PUCKPULSE_MYSQL_ROOT_PASSWORD:?Set a local root password}
+    volumes:
+      - mysql_data:/var/lib/mysql
+      - ./sql/001_create_schema.sql:/docker-entrypoint-initdb.d/001_create_schema.sql:ro
+      - ./sql/002_contracts.sql:/docker-entrypoint-initdb.d/002_contracts.sql:ro
+
+      - ./sql/003_audit_log.sql:/docker-entrypoint-initdb.d/003_audit_log.sql:ro
+      - ./sql/004_coursework_objects.sql:/docker-entrypoint-initdb.d/004_coursework_objects.sql:ro
+
+volumes:
+  mysql_data:

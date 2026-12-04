@@ -23,6 +23,9 @@ nosetests.xml
 coverage.xml
 *.cover
 *.log
+.env
+.env.*
+!.env.example
 .mypy_cache/
 .pytest_cache/
 
@@ -33,3 +36,4 @@ coverage.xml
 # OS generated files
 .DS_Store
 Thumbs.db
+/outputs/
