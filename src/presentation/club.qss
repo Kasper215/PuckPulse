@@ -1,0 +1,46 @@
+QWidget {
+    background: #101923;
+    color: #e9f1f7;
+    font-family: "Segoe UI";
+    font-size: 13px;
+}
+QLabel { background: transparent; }
+QFrame#sidebar { background: #0a131d; border-right: 1px solid #263749; }
+QLabel#brand { color: #a7e6fb; font-size: 29px; font-weight: 750; padding-left: 7px; }
+QLabel#muted { color: #a6b8c8; }
+QLabel#pageTitle { font-size: 32px; font-weight: 700; }
+QLabel#sectionTitle { font-size: 16px; font-weight: 650; }
+QLabel#count {
+    color: #a7e6fb; background: #233848;
+    border-radius: 9px; padding: 3px 9px;
+}
+QFrame#panel { background: #172433; border: 1px solid #2a3c4f; border-radius: 10px; }
+QListWidget {
+    background: #121e2b; alternate-background-color: #182839;
+    border: 1px solid #31465b; border-radius: 5px;
+    outline: none; selection-background-color: #294d64; selection-color: #ffffff;
+}
+QListWidget::item { padding: 8px; }
+QListWidget::item:hover:!selected { background: #223b50; }
+QListWidget#navigation { background: transparent; border: none; }
+QListWidget#navigation::item { padding: 12px 12px; margin-bottom: 4px; border-radius: 5px; }
+QListWidget#navigation::item:selected {
+    background: #20394c; color: #c5f1ff; border-left: 3px solid #77d8f8;
+    font-weight: 600;
+}
+QLineEdit, QComboBox, QSpinBox, QDateEdit {
+    background: #101c29; border: 1px solid #41586c; border-radius: 5px;
+    min-height: 23px; padding: 4px 7px; selection-background-color: #345976;
+}
+QComboBox, QSpinBox, QDateEdit { padding-right: 20px; }
+QComboBox QAbstractItemView { background: #172433; selection-background-color: #294d64; }
+QLineEdit:focus, QComboBox:focus, QSpinBox:focus, QDateEdit:focus, QListWidget:focus {
+    border-color: #83d8f2;
+}
+QPushButton#primary {
+    background: #9ce3f8; color: #082438; border: 2px solid transparent;
+    border-radius: 6px; min-height: 33px; padding: 1px 14px; font-weight: 700;
+}
+QPushButton#primary:hover { background: #c0effc; }
+QPushButton#primary:pressed { background: #77cce8; }
+QPushButton#primary:focus { border-color: #ffffff; }
